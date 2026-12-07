@@ -88,8 +88,30 @@ jobs:
       - name: Export Release AAB and APK
         run: |
           mkdir -p build/android
+
+          python3 - << 'EOF'
+          import re
+          path = "export_presets.cfg"
+          with open(path, "r", encoding="utf-8") as f:
+              s = f.read()
+          s = re.sub(r'^export_path=.*$', 'export_path="build/android/Arcade-release.aab"', s, flags=re.M)
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(s)
+          EOF
           godot --headless --export-release "Arcade" build/android/Arcade-release.aab
+
+          python3 - << 'EOF'
+          import re
+          path = "export_presets.cfg"
+          with open(path, "r", encoding="utf-8") as f:
+              s = f.read()
+          s = re.sub(r'^export_path=.*$', 'export_path="build/android/Arcade-release.apk"', s, flags=re.M)
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(s)
+          EOF
           godot --headless --export-release "Arcade" build/android/Arcade-release.apk
+
+          ls -lh build/android/
 
       - name: Clean up temporary keystore
         if: always()
