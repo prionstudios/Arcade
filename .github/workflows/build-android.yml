@@ -1,4 +1,4 @@
-name: Build Android Release (AAB)
+name: Build Android Release (APK)
 
 on:
   workflow_dispatch:
@@ -51,7 +51,7 @@ jobs:
               "keystore/release": f'"{ks_path}"',
               "keystore/release_user": f'"{ks_user}"',
               "keystore/release_password": f'"{ks_pass}"',
-              "export_path": '"build/android/Arcade-release.aab"',
+              "export_path": '"build/android/Arcade-release.apk"',
           }
 
           for key, val in updates.items():
@@ -64,9 +64,9 @@ jobs:
           with open(path, "w", encoding="utf-8") as f:
               f.write(content)
 
-          print("--- export_presets.cfg relevant lines ---")
+          print("--- export_presets.cfg keys ---")
           for line in content.splitlines():
-              if any(k in line for k in ["keystore/", "export_path", "name=\"Arcade\"", "options]"]):
+              if any(w in line.lower() for w in ["aab", "apk", "export_path", "keystore", "format"]):
                   print(line)
           EOF
 
@@ -87,10 +87,10 @@ jobs:
           unzip -q /tmp/godot/templates.tpz -d /tmp/godot/templates
           mv /tmp/godot/templates/templates/* "$HOME/.local/share/godot/export_templates/$GODOT_DIR_VER/"
 
-      - name: Export Release AAB
+      - name: Export Release APK
         run: |
           mkdir -p build/android
-          godot --headless --export-release "Arcade" build/android/Arcade-release.aab
+          godot --headless --export-release "Arcade" build/android/Arcade-release.apk
           ls -lh build/android/
 
       - name: Clean up temporary keystore
