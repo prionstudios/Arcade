@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cm3pvrfikt58d"]
+
+[ext_resource type="Script" uid="uid://bm0063wchqcr6" path="res://Hauptordner/main_menu.gd" id="1_35yge"]
+
+[node name="main_menu" type="Control" unique_id=1428079617]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_35yge")
+
+[node name="Background" type="ColorRect" parent="." unique_id=495077468]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 1
+
+[node name="Title" type="Label" parent="." unique_id=1315304459]
+layout_mode = 0
+offset_left = 530.0
+offset_top = 130.0
+offset_right = 593.0
+offset_bottom = 157.0
+text = "ARCADE"
+horizontal_alignment = 1
+
+[node name="GameList" type="VBoxContainer" parent="." unique_id=1438948773]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 300.0
+offset_right = 725.0
+offset_bottom = 598.0
+
+[node name="SnakeButton" type="Button" parent="GameList" unique_id=938465492]
+layout_mode = 2
+text = "Snake"
+
+[node name="PongButton" type="Button" parent="GameList" unique_id=1647383119]
+layout_mode = 2
+text = "Pong"
+
+[node name="BreakoutButton" type="Button" parent="GameList" unique_id=222936168]
+layout_mode = 2
+text = "Breakout
+"
+
+[node name="ShooterButton" type="Button" parent="GameList" unique_id=1557107233]
+layout_mode = 2
+text = "Shooter"
+
+[node name="TankBattleButton" type="Button" parent="GameList" unique_id=1617145140]
+layout_mode = 2
+text = "TankBattle
+"
+
+[node name="TowerDefenseButton" type="Button" parent="GameList" unique_id=1893351739]
+layout_mode = 2
+text = "Tower Defense "
+
+[node name="GravitySurgeButton" type="Button" parent="GameList" unique_id=600631930]
+layout_mode = 2
+text = "Gravity Surge"
+
+[node name="RanglistenButton" type="Button" parent="GameList" unique_id=1263678398]
+layout_mode = 2
+text = "Ranglisten"
+
+[connection signal="mouse_entered" from="GameList/SnakeButton" to="." method="_on_snake_button_mouse_entered"]
+[connection signal="pressed" from="GameList/SnakeButton" to="." method="_on_snake_button_pressed"]
+[connection signal="tree_exiting" from="GameList/SnakeButton" to="." method="_on_snake_button_tree_exiting"]
+[connection signal="pressed" from="GameList/PongButton" to="." method="_on_pong_button_pressed"]
+[connection signal="pressed" from="GameList/BreakoutButton" to="." method="_on_breakout_button_pressed"]
+[connection signal="pressed" from="GameList/ShooterButton" to="." method="_on_shooter_button_pressed"]
+[connection signal="pressed" from="GameList/TankBattleButton" to="." method="_on_tank_button_pressed"]
+[connection signal="pressed" from="GameList/TowerDefenseButton" to="." method="_on_tower_defense_button_pressed"]
+[connection signal="pressed" from="GameList/GravitySurgeButton" to="." method="_on_gravity_surge_button_pressed"]
+[connection signal="pressed" from="GameList/RanglistenButton" to="." method="_on_ranglisten_button_pressed"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmpgrwiibffjw"]
+
+[ext_resource type="Script" uid="uid://b7naxw5oscsmv" path="res://tower_defense.gd" id="1_cvu4u"]
+
+[node name="Tower Defense" type="Node2D" unique_id=1258844488]
+script = ExtResource("1_cvu4u")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://de4mggdrcunas"]
+
+[ext_resource type="Script" uid="uid://byeol7wbxpg4r" path="res://Gravity_Surge.gd" id="1_wtcvy"]
+
+[node name="Gravity Surge" type="Node2D" unique_id=1339132099]
+script = ExtResource("1_wtcvy")

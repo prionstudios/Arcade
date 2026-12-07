@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dw4ufgumxg0u5"]
+
+[ext_resource type="Script" uid="uid://fud0qfm73u26" path="res://breakout.gd" id="1_8b6ae"]
+
+[node name="breakout" type="Node2D" unique_id=1558673913]
+script = ExtResource("1_8b6ae")

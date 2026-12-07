@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cc0dbo8s47nb2"]
+
+[ext_resource type="Script" uid="uid://cmrxc8c67l5dl" path="res://login_ui.gd" id="1_6iot3"]
+
+[node name="LoginUI" type="Control" unique_id=1167551102]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6iot3")

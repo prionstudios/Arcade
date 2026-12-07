@@ -1,0 +1,57 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[admob]
+
+general/android/enabled=false
+general/android/app_id="ca-app-pub-7422407266713517~7956420249"
+general/ios/enabled=false
+
+[application]
+
+config/name="arcade"
+run/main_scene="uid://cm3pvrfikt58d"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://d2ttkchelqv5o"
+
+[autoload]
+
+GameOverlay="*uid://c3fjc8bii1g45"
+SoundManager="*uid://c7nxl68vs803q"
+HighscoreManager="*uid://bi8efy7k28r8s"
+AdsManager="*uid://drpyyco11a0ty"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/admob/plugin.cfg")
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://translations/ui.de.translation", "res://translations/ui.en.translation", "res://translations/ui.es.translation", "res://translations/ui.fr.translation", "res://translations/ui.it.translation")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+textures/vram_compression/import_s3tc_bptc=true

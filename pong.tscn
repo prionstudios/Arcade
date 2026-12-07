@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bqjxnh4ssxyh2"]
+
+[ext_resource type="Script" path="res://pong.gd" id="1_mmv2g"]
+
+[node name="Pong" type="Node2D" unique_id=853927106]
+script = ExtResource("1_mmv2g")

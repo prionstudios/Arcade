@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b3enscdfirgug"]
+
+[ext_resource type="Script" uid="uid://d4iv6sup41wpm" path="res://flachland.gd" id="1_djx6x"]
+
+[node name="Flachland" type="Node2D" unique_id=401140388]
+script = ExtResource("1_djx6x")

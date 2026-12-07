@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://7mg3oony6fx6"]
+
+[ext_resource type="Script" uid="uid://clol2fcuky73i" path="res://Hauptordner/Einzelne Games/TankBattle/tank.gd" id="1_750fd"]
+[ext_resource type="AudioStream" uid="uid://cokya8yjoofgb" path="res://Sound FX Starter Pack Vol. 1/Sci-Fi/Pulse Sniper.wav" id="2_ivegd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g7b7a"]
+size = Vector2(48, 64)
+
+[node name="Tank" type="CharacterBody2D" unique_id=1527418279]
+script = ExtResource("1_750fd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=762507675]
+shape = SubResource("RectangleShape2D_g7b7a")
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="." unique_id=1468079966]
+stream = ExtResource("2_ivegd")

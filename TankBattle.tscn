@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bvbjat7aj3adt"]
+
+[ext_resource type="Script" uid="uid://b5kgox5af33ky" path="res://Hauptordner/Einzelne Games/TankBattle/main.gd" id="1_utk06"]
+[ext_resource type="PackedScene" uid="uid://7mg3oony6fx6" path="res://Hauptordner/Einzelne Games/TankBattle/tank.tscn" id="2_utk06"]
+
+[node name="Main" type="Node2D" unique_id=508186894]
+script = ExtResource("1_utk06")
+
+[node name="Tank" parent="." unique_id=1527418279 instance=ExtResource("2_utk06")]
+position = Vector2(500, 300)
