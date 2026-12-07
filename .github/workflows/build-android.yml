@@ -81,39 +81,11 @@ jobs:
           unzip -q /tmp/godot/templates.tpz -d /tmp/godot/templates
           mv /tmp/godot/templates/templates/* "$HOME/.local/share/godot/export_templates/$GODOT_DIR_VER/"
 
-      - name: Export Release AAB and APK
+      - name: Export Release AAB
         run: |
-          mkdir -p build/aab build/apk
-
-          python3 - << 'EOF'
-          import re
-          path = "export_presets.cfg"
-          with open(path, "r", encoding="utf-8") as f:
-              s = f.read()
-          if re.search(r'^gradle/export_aab=.*$', s, flags=re.M):
-              s = re.sub(r'^gradle/export_aab=.*$', 'gradle/export_aab=true', s, flags=re.M)
-          else:
-              s += '\ngradle/export_aab=true\n'
-          with open(path, "w", encoding="utf-8") as f:
-              f.write(s)
-          EOF
-          godot --headless --export-release "Arcade" build/aab/Arcade-release.aab
-
-          python3 - << 'EOF'
-          import re
-          path = "export_presets.cfg"
-          with open(path, "r", encoding="utf-8") as f:
-              s = f.read()
-          if re.search(r'^gradle/export_aab=.*$', s, flags=re.M):
-              s = re.sub(r'^gradle/export_aab=.*$', 'gradle/export_aab=false', s, flags=re.M)
-          else:
-              s += '\ngradle/export_aab=false\n'
-          with open(path, "w", encoding="utf-8") as f:
-              f.write(s)
-          EOF
-          godot --headless --export-release "Arcade" build/apk/Arcade-release.apk
-
-          ls -lh build/aab/ build/apk/
+          mkdir -p build/android
+          godot --headless --export-release "Arcade" build/android/Arcade-release.aab
+          ls -lh build/android/
 
       - name: Clean up temporary keystore
         if: always()
@@ -123,6 +95,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: arcade-android-release
-          path: |
-            build/aab/*
-            build/apk/*
+          path: build/android/*
