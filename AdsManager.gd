@@ -2,20 +2,21 @@ extends Node
 
 signal interstitial_finished(success: bool)
 signal rewarded_finished(rewarded: bool)
+signal revive_granted
 signal revive_limit_updated(remaining: int, max_per_hour: int)
 
 const ADMOB_APP_ID: String = "ca-app-pub-7422407266713517~7956428249"
-const INTERSTITIAL_AD_UNIT_ID: String = "" # Hier bei Bedarf die echte Interstitial-ID (ca-app-pub-.../...) eintragen
+const INTERSTITIAL_AD_UNIT_ID: String = "" # Echte Interstitial-Unit-ID eintragen, falls USE_TEST_IDS = false
 const REWARDED_AD_UNIT_ID: String = "ca-app-pub-7422407266713517/6169024656"
 
 # Offizielle Google-Test-IDs für Entwicklung & Tests
 const TEST_INTERSTITIAL_ID: String = "ca-app-pub-3940256099942544/1033173712"
 const TEST_REWARDED_ID: String = "ca-app-pub-3940256099942544/5224354917"
 
-# Für echte Release-APK mit eigenen Units auf false setzen
+# Für echte Release-Builds mit eigenen Units auf false setzen
 const USE_TEST_IDS: bool = true
 
-const MENU_AD_COOLDOWN_SEC: float = 150.0 # 2,5 Minuten = 150 Sekunden
+const MENU_AD_COOLDOWN_SEC: float = 150.0
 const MAX_REVIVES_PER_HOUR: int = 3
 const HOUR_IN_SEC: float = 3600.0
 
@@ -24,6 +25,11 @@ var _revive_timestamps_sec: Array[float] = []
 var _is_initialized: bool = false
 var _active_interstitial = null
 var _active_rewarded = null
+var _rewarded_ready: bool = false
+var _is_loading_rewarded: bool = false
+
+# Referenzen halten, damit Callbacks/Listener nicht zu früh freigegeben werden
+var _keep_refs: Array = []
 
 var _MobileAdsScript = null
 var _AdRequestScript = null
@@ -39,6 +45,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	_load_scripts()
 	_init_admob_if_available()
+	_preload_rewarded_ad()
 
 
 func _find_script(file_name: String, fallback_subpath: String):
@@ -71,7 +78,7 @@ func _init_admob_if_available() -> void:
 			mobile_ads.call("initialize")
 		print("[AdManager] MobileAds initialisiert.")
 	else:
-		push_warning("[AdManager] MobileAds.gd nicht gefunden.")
+		push_warning("[AdManager] MobileAds.gd nicht gefunden (kein AdMob-SDK im aktuellen Build/Editor).")
 	_is_initialized = true
 
 
@@ -103,7 +110,14 @@ func _prune_expired_revives(now: float) -> void:
 		revive_limit_updated.emit(get_remaining_revives(), MAX_REVIVES_PER_HOUR)
 
 
-# --- 1. HAUPTMENÜ-WERBUNG (alle 2,5 Minuten bei Rückkehr ins Hauptmenü) ---
+func _set_overlay_ad_active(active: bool) -> void:
+	if has_node("/root/GameOverlay"):
+		var ov := get_node("/root/GameOverlay")
+		if ov.has_method("set_ad_active"):
+			ov.call("set_ad_active", active)
+
+
+# --- 1. HAUPTMENÜ-WERBUNG ---
 
 func on_returned_to_main_menu() -> void:
 	var now: float = _get_now_sec()
@@ -117,13 +131,26 @@ func get_menu_ad_remaining_seconds() -> float:
 	return maxf(0.0, MENU_AD_COOLDOWN_SEC - elapsed)
 
 
-# --- 2. WIEDERBELEBEN-WERBUNG (max. 3x pro Stunde, nur gegen Bots) ---
+# --- 2. WIEDERBELEBEN-WERBUNG ---
 
-func can_show_revive_ad(is_against_bots: bool) -> bool:
+func can_show_revive_ad(is_against_bots: bool = true) -> bool:
 	if not is_against_bots:
 		return false
 	_prune_expired_revives(_get_now_sec())
 	return _revive_timestamps_sec.size() < MAX_REVIVES_PER_HOUR
+
+
+# Kompatibel mit GameOverlay.gd
+func can_use_revive() -> bool:
+	return can_show_revive_ad(true)
+
+
+func is_rewarded_ready() -> bool:
+	if _active_rewarded != null:
+		return true
+	if _RewardedLoaderScript == null or _AdRequestScript == null:
+		return true # Mock-/Fallback-Modus für Tests
+	return _rewarded_ready or not _is_loading_rewarded
 
 
 func get_remaining_revives() -> int:
@@ -131,14 +158,19 @@ func get_remaining_revives() -> int:
 	return maxi(0, MAX_REVIVES_PER_HOUR - _revive_timestamps_sec.size())
 
 
-func request_revive_ad(is_against_bots: bool) -> void:
+func request_revive_ad(is_against_bots: bool = true) -> void:
 	if not can_show_revive_ad(is_against_bots):
 		rewarded_finished.emit(false)
 		return
 	_show_rewarded_ad("revive")
 
 
-# --- INTERNE AD-SDK-ANBINDUNG (Poing Studios AdMob 5.1.0) ---
+# Kompatibel mit GameOverlay.gd
+func show_revive_ad() -> void:
+	request_revive_ad(true)
+
+
+# --- INTERNE AD-SDK-ANBINDUNG ---
 
 func _show_interstitial_ad(placement: String) -> void:
 	_init_admob_if_available()
@@ -146,12 +178,14 @@ func _show_interstitial_ad(placement: String) -> void:
 	print("[AdManager] Interstitial für: ", placement, " | Unit: ", unit_id)
 
 	if unit_id.is_empty() or _InterstitialLoaderScript == null or _AdRequestScript == null:
+		push_warning("[AdManager] Interstitial übersprungen (Unit leer oder AdMob-Skripte fehlen).")
 		interstitial_finished.emit(false)
 		return
 
 	var loader = _InterstitialLoaderScript.new()
 	var request = _AdRequestScript.new()
 	var callback = _InterstitialCallbackScript.new() if _InterstitialCallbackScript != null else null
+	_keep_refs.append_array([loader, request, callback])
 
 	if callback != null:
 		if "on_ad_failed_to_load" in callback:
@@ -159,15 +193,18 @@ func _show_interstitial_ad(placement: String) -> void:
 				var msg := str(err.message) if err != null and "message" in err else str(err)
 				push_warning("[AdManager] Interstitial Fehler: " + msg)
 				_active_interstitial = null
+				_set_overlay_ad_active(false)
 				interstitial_finished.emit(false)
 		if "on_ad_loaded" in callback:
 			callback.on_ad_loaded = func(ad) -> void:
 				_active_interstitial = ad
 				_attach_interstitial_callbacks(ad)
 				if ad != null and ad.has_method("show"):
+					_set_overlay_ad_active(true)
 					ad.call("show")
 				else:
 					_active_interstitial = null
+					_set_overlay_ad_active(false)
 					interstitial_finished.emit(false)
 
 	if loader.has_method("load"):
@@ -183,16 +220,51 @@ func _attach_interstitial_callbacks(ad) -> void:
 	if ad == null or _FullScreenCallbackScript == null:
 		return
 	var cb = _FullScreenCallbackScript.new()
+	_keep_refs.append(cb)
 	if "on_ad_dismissed_full_screen_content" in cb:
 		cb.on_ad_dismissed_full_screen_content = func() -> void:
 			_active_interstitial = null
+			_set_overlay_ad_active(false)
 			interstitial_finished.emit(true)
 	if "on_ad_failed_to_show_full_screen_content" in cb:
 		cb.on_ad_failed_to_show_full_screen_content = func(_err) -> void:
 			_active_interstitial = null
+			_set_overlay_ad_active(false)
 			interstitial_finished.emit(false)
 	if "full_screen_content_callback" in ad:
 		ad.full_screen_content_callback = cb
+
+
+func _preload_rewarded_ad() -> void:
+	var unit_id: String = _get_effective_rewarded_id()
+	if unit_id.is_empty() or _RewardedLoaderScript == null or _AdRequestScript == null or _is_loading_rewarded:
+		return
+	_is_loading_rewarded = true
+	var loader = _RewardedLoaderScript.new()
+	var request = _AdRequestScript.new()
+	var callback = _RewardedCallbackScript.new() if _RewardedCallbackScript != null else null
+	_keep_refs.append_array([loader, request, callback])
+
+	if callback != null:
+		if "on_ad_failed_to_load" in callback:
+			callback.on_ad_failed_to_load = func(err) -> void:
+				_is_loading_rewarded = false
+				_rewarded_ready = false
+				var msg := str(err.message) if err != null and "message" in err else str(err)
+				push_warning("[AdManager] Rewarded Preload fehlgeschlagen: " + msg)
+		if "on_ad_loaded" in callback:
+			callback.on_ad_loaded = func(ad) -> void:
+				_is_loading_rewarded = false
+				_active_rewarded = ad
+				_rewarded_ready = (ad != null)
+
+	if loader.has_method("load"):
+		if callback != null:
+			loader.call("load", unit_id, request, callback)
+		else:
+			loader.call("load", unit_id, request)
+	else:
+		_is_loading_rewarded = false
 
 
 func _show_rewarded_ad(placement: String) -> void:
@@ -204,6 +276,7 @@ func _show_rewarded_ad(placement: String) -> void:
 		rewarded_finished.emit(false)
 		return
 
+	_set_overlay_ad_active(true)
 	var earned: bool = false
 	if _RewardedLoaderScript == null or _AdRequestScript == null:
 		push_warning("[AdManager] RewardedAdLoader.gd oder AdRequest.gd fehlt – Mock-Flow aktiv.")
@@ -211,66 +284,81 @@ func _show_rewarded_ad(placement: String) -> void:
 	else:
 		earned = await _run_poing_rewarded_ad(unit_id)
 
+	_set_overlay_ad_active(false)
+
 	if earned and placement == "revive":
 		var now: float = _get_now_sec()
 		_prune_expired_revives(now)
 		if _revive_timestamps_sec.size() < MAX_REVIVES_PER_HOUR:
 			_revive_timestamps_sec.append(now)
 			revive_limit_updated.emit(get_remaining_revives(), MAX_REVIVES_PER_HOUR)
+		revive_granted.emit()
 
 	rewarded_finished.emit(earned)
+	_preload_rewarded_ad()
 
 
 func _run_poing_rewarded_ad(unit_id: String) -> bool:
-	var loader = _RewardedLoaderScript.new()
-	var request = _AdRequestScript.new()
-	var callback = _RewardedCallbackScript.new() if _RewardedCallbackScript != null else null
-
 	var earned: bool = false
 	var done: bool = false
 
-	if callback != null:
-		if "on_ad_failed_to_load" in callback:
-			callback.on_ad_failed_to_load = func(err) -> void:
-				var msg := str(err.message) if err != null and "message" in err else str(err)
-				push_warning("[AdManager] Rewarded Fehler beim Laden: " + msg)
-				done = true
-		if "on_ad_loaded" in callback:
-			callback.on_ad_loaded = func(ad) -> void:
-				_active_rewarded = ad
-				if ad == null:
+	var listener = _RewardListenerScript.new() if _RewardListenerScript != null else null
+	if listener != null and "on_user_earned_reward" in listener:
+		listener.on_user_earned_reward = func(_item) -> void:
+			earned = true
+
+	var attach_and_show = func(ad) -> void:
+		_active_rewarded = ad
+		_rewarded_ready = false
+		if ad == null:
+			done = true
+			return
+		if _FullScreenCallbackScript != null and "full_screen_content_callback" in ad:
+			var fs_cb = _FullScreenCallbackScript.new()
+			_keep_refs.append(fs_cb)
+			if "on_ad_dismissed_full_screen_content" in fs_cb:
+				fs_cb.on_ad_dismissed_full_screen_content = func() -> void:
 					done = true
-					return
-				if _FullScreenCallbackScript != null and "full_screen_content_callback" in ad:
-					var fs_cb = _FullScreenCallbackScript.new()
-					if "on_ad_dismissed_full_screen_content" in fs_cb:
-						fs_cb.on_ad_dismissed_full_screen_content = func() -> void:
-							done = true
-					if "on_ad_failed_to_show_full_screen_content" in fs_cb:
-						fs_cb.on_ad_failed_to_show_full_screen_content = func(_err) -> void:
-							done = true
-					ad.full_screen_content_callback = fs_cb
-
-				var listener = _RewardListenerScript.new() if _RewardListenerScript != null else null
-				if listener != null and "on_user_earned_reward" in listener:
-					listener.on_user_earned_reward = func(_item) -> void:
-						earned = true
-
-				if ad.has_method("show"):
-					if listener != null:
-						ad.call("show", listener)
-					else:
-						ad.call("show")
-				else:
+			if "on_ad_failed_to_show_full_screen_content" in fs_cb:
+				fs_cb.on_ad_failed_to_show_full_screen_content = func(_err) -> void:
 					done = true
+			ad.full_screen_content_callback = fs_cb
 
-	if loader.has_method("load"):
-		if callback != null:
-			loader.call("load", unit_id, request, callback)
+		if ad.has_method("show"):
+			if listener != null:
+				ad.call("show", listener)
+			else:
+				ad.call("show")
 		else:
-			loader.call("load", unit_id, request)
+			done = true
+
+	if _active_rewarded != null:
+		var cached_ad = _active_rewarded
+		_active_rewarded = null
+		attach_and_show.call(cached_ad)
 	else:
-		done = true
+		var loader = _RewardedLoaderScript.new()
+		var request = _AdRequestScript.new()
+		var callback = _RewardedCallbackScript.new() if _RewardedCallbackScript != null else null
+		_keep_refs.append_array([loader, request, callback, listener])
+
+		if callback != null:
+			if "on_ad_failed_to_load" in callback:
+				callback.on_ad_failed_to_load = func(err) -> void:
+					var msg := str(err.message) if err != null and "message" in err else str(err)
+					push_warning("[AdManager] Rewarded Fehler beim Laden: " + msg)
+					done = true
+			if "on_ad_loaded" in callback:
+				callback.on_ad_loaded = func(ad) -> void:
+					attach_and_show.call(ad)
+
+		if loader.has_method("load"):
+			if callback != null:
+				loader.call("load", unit_id, request, callback)
+			else:
+				loader.call("load", unit_id, request)
+		else:
+			done = true
 
 	while not done:
 		await get_tree().process_frame
