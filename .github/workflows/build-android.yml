@@ -42,7 +42,7 @@ jobs:
       - name: Export APK and AAB
         run: |
           mkdir -p build/android
-          godot --headless --export-release "Arcade" build/android/Arcade.aab
+          godot --headless --export-release "Arcade" build/android/Arcade-release.apk
           godot --headless --export-debug "Arcade" build/android/Arcade-debug.apk
 
       - name: Upload build artifacts
