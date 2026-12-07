@@ -1,0 +1,409 @@
+Keys,de,en,es,it,fr
+BTN_RESUME,Fortsetzen,Resume,Reanudar,Riprendi,Reprendre
+BTN_RESTART,Neustart,Restart,Reiniciar,Riavvia,Recommencer
+BTN_DIFFICULTY,Schwierigkeit,Difficulty,Dificultad,Difficoltà,Difficulté
+BTN_LANGUAGE,Sprache,Language,Idioma,Lingua,Langue
+BTN_QUIT,Hauptmenü,Main Menu,Menú principal,Menu principale,Menu principal
+COUNTDOWN_GO,LOS!,GO!,¡YA!,VIA!,GO !
+OVERLAY_ROTATE,GERÄT DREHEN,ROTATE DEVICE,GIRA EL DISPOSITIVO,RUOTA IL DISPOSITIVO,TOURNE L'APPAREIL
+ROTATE_PORTRAIT,Bitte ins Hochformat drehen,Please rotate to portrait,Por favor gira a vertical,Ruota in verticale,Veuillez tourner en portrait
+ROTATE_LANDSCAPE,Bitte ins Querformat drehen,Please rotate to landscape,Por favor gira a horizontal,Ruota in orizzontale,Veuillez tourner en paysage
+BTN_LEADERBOARD,Ranglisten,Leaderboards,Clasificaciones,Classifiche,Classements
+TITLE_LEADERBOARD,RANGLISTE,LEADERBOARD,CLASIFICACIÓN,CLASSIFICA,CLASSEMENT
+BTN_LOGIN,Anmelden,Sign In,Iniciar sesión,Accedi,Connexion
+BTN_LOGOUT,Abmelden,Sign Out,Cerrar sesión,Esci,Déconnexion
+BTN_BACK,← Zurück,← Back,← Volver,← Indietro,← Retour
+DIFF_EASY,Leicht,Easy,Fácil,Facile,Facile
+DIFF_NORMAL,Normal,Normal,Normal,Normale,Normal
+DIFF_HARD,Schwer,Hard,Difícil,Difficile,Difficile
+SEC_TOP5,TOP 5,TOP 5,TOP 5,TOP 5,TOP 5
+SEC_YOUR_RANK,DEIN PLATZ,YOUR RANK,TU PUESTO,LA TUA POSIZIONE,TON RANG
+SEC_ALL_RANKS,GESAMTRANGLISTE,ALL RANKINGS,CLASIFICACIÓN GENERAL,CLASSIFICA GENERALE,CLASSEMENT GÉNÉRAL
+LABEL_YOU,Du,You,Tú,Tu,Toi
+LABEL_MUSIC,Musik,Music,Música,Musica,Musique
+LABEL_SFX,SFX,SFX,SFX,SFX,SFX
+LB_TITLE,RANGLISTE,LEADERBOARD,CLASIFICACIÓN,CLASSIFICA,CLASSEMENT
+LB_TOP_5,TOP 5,TOP 5,TOP 5,TOP 5,TOP 5
+LB_YOUR_RANK,DEIN PLATZ,YOUR RANK,TU PUESTO,LA TUA POSIZIONE,VOTRE RANG
+LB_OVERALL_LEADERBOARD,GESAMTRANGLISTE,OVERALL LEADERBOARD,CLASIFICACIÓN GENERAL,CLASSIFICA GENERALE,CLASSEMENT GÉNÉRAL
+LB_BACK_BTN,← Zurück,← Back,← Volver,← Indietro,← Retour
+LB_LOGIN_BTN,Anmelden,Sign In,Iniciar sesión,Accedi,Connexion
+LB_DEFAULT_PLAYER,Spieler,Player,Jugador,Giocatore,Joueur
+LB_GAME_FALLBACK,Spiel,Game,Juego,Gioco,Jeu
+LB_NO_ENTRIES,Noch keine Einträge für diese Auswahl.,No entries for this selection yet.,Aún no hay entradas para esta selección.,Nessuna voce per questa selezione.,Aucune entrée pour cette sélection.
+LB_YOU_SUFFIX,%s (Du),%s (You),%s (Tú),%s (Tu),%s (Vous)
+LB_LOGIN_SCENE_MISSING,Login-Szene nicht gefunden: %s,Login scene not found: %s,Escena de inicio de sesión no encontrada: %s,Scena di accesso non trovata: %s,Scène de connexion introuvable : %s
+MAIN_TITLE,ARCADE HUB,ARCADE HUB,ARCADE HUB,ARCADE HUB,ARCADE HUB
+MAIN_BTN_LEADERBOARD,Rangliste,Leaderboard,Clasificación,Classifica,Classement
+MAIN_BTN_LOGIN,Login,Login,Iniciar sesión,Accedi,Connexion
+MAIN_BTN_BACK,Zurück,Back,Volver,Indietro,Retour
+GAME_SNAKE,Snake,Snake,Snake,Snake,Snake
+GAME_PONG,Pong,Pong,Pong,Pong,Pong
+GAME_BREAKOUT,Breakout,Breakout,Breakout,Breakout,Breakout
+GAME_SHOOTER,Shooter,Shooter,Shooter,Shooter,Shooter
+GAME_TANK_BATTLE,Tank Battle,Tank Battle,Tank Battle,Tank Battle,Tank Battle
+GAME_TOWER_DEFENSE,Tower Defense,Tower Defense,Tower Defense,Tower Defense,Tower Defense
+GAME_GRAVITY_SURGE,Gravity Surge,Gravity Surge,Gravity Surge,Gravity Surge,Gravity Surge
+PONG_TITLE,PONG,PONG,PONG,PONG,PONG
+PONG_VS_BOT,Gegen Bot,Vs Bot,Contra bot,Contro bot,Contre bot
+PONG_LOCAL_2P,Lokal 2P,Local 2P,Local 2J,Locale 2G,Local 2J
+PONG_CREATE_HOST,Host erstellen,Create Host,Crear anfitrión,Crea host,Créer un hôte
+PONG_CREATE_HOST_UPPER,HOST ERSTELLEN,CREATE HOST,CREAR ANFITRIÓN,CREA HOST,CRÉER UN HÔTE
+PONG_JOIN_HOST,Host beitreten,Join Host,Unirse a anfitrión,Unisciti a host,Rejoindre un hôte
+PONG_JOIN_HOST_UPPER,HOST BEITRETEN,JOIN HOST,UNIRSE A ANFITRIÓN,UNISCITI A HOST,REJOINDRE UN HÔTE
+PONG_CREATE_CODE,Mit Code erstellen,Create with Code,Crear con código,Crea con codice,Créer avec un code
+PONG_ENTER_CODE,Code eingeben,Enter Code,Introducir código,Inserisci codice,Entrer un code
+PONG_ENTER_CODE_UPPER,CODE EINGEBEN,ENTER CODE,INTRODUCIR CÓDIGO,INSERISCI CODICE,ENTRER UN CODE
+PONG_RANDOM_GAME,Zufallsspiel,Random Match,Partida aleatoria,Partita casuale,Partie aléatoire
+PONG_JOIN_BTN,Beitreten,Join,Unirse,Unisciti,Rejoindre
+PONG_BACK,Zurück,Back,Volver,Indietro,Retour
+PONG_PLACEHOLDER_CODE,Raumcode,Room code,Código de sala,Codice stanza,Code de salon
+PONG_PLACEHOLDER_IP,IP-Adresse,IP address,Dirección IP,Indirizzo IP,Adresse IP
+PONG_WAITING_OPPONENT,Warte auf Gegner...,Waiting for opponent...,Esperando al oponente...,In attesa dell'avversario...,En attente d'un adversaire...
+PONG_SEARCHING_RANDOM,Suche Zufallsspiel...,Searching random match...,Buscando partida aleatoria...,Ricerca partita casuale...,Recherche d'une partie aléatoire...
+PONG_HOST_WAITING_CODE,Raumcode: %s – Warte auf Spieler...,Room code: %s – Waiting for player...,Código de sala: %s – Esperando jugador...,Codice stanza: %s – In attesa del giocatore...,Code de salon : %s – En attente d'un joueur...
+PONG_HOST_WAITING_RANDOM,Zufallsspiel offen – Warte auf Spieler...,Random match open – Waiting for player...,Partida aleatoria abierta – Esperando jugador...,Partita casuale aperta – In attesa del giocatore...,Partie aléatoire ouverte – En attente d'un joueur...
+PONG_ENTER_CODE_FIRST,Bitte zuerst einen Raumcode eingeben,Please enter a room code first,Introduce primero un código de sala,Inserisci prima un codice stanza,Veuillez d'abord saisir un code de salon
+PONG_HOST_START_FAILED,Host konnte nicht gestartet werden (%d),Failed to start host (%d),No se pudo iniciar el host (%d),Impossibile avviare l'host (%d),Impossible de démarrer l'hôte (%d)
+PONG_CONNECT_FAILED,Verbindung fehlgeschlagen (%d),Connection failed (%d),Error de conexión (%d),Connessione fallita (%d),Échec de la connexion (%d)
+PONG_CONNECTING_CODE,Verbinde mit Code %s...,Connecting with code %s...,Conectando con el código %s...,Connessione con codice %s...,Connexion avec le code %s...
+PONG_PEER_CONNECTED,Spieler %d verbunden,Player %d connected,Jugador %d conectado,Giocatore %d connesso,Joueur %d connecté
+PONG_CONNECTED,Verbunden,Connected,Conectado,Connesso,Connecté
+PONG_NO_HOST_FOUND,Kein Host gefunden,No host found,No se encontró ningún host,Nessun host trovato,Aucun hôte trouvé
+PONG_PEER_LEFT,Spieler %d hat das Spiel verlassen,Player %d left the game,El jugador %d ha salido de la partida,Il giocatore %d ha lasciato la partita,Le joueur %d a quitté la partie
+PONG_HOST_DISCONNECTED,Verbindung zum Host getrennt,Disconnected from host,Se perdió la conexión con el host,Connessione all'host interrotta,Déconnexion de l'hôte
+PONG_YOU_WON,GEWONNEN!,YOU WON!,¡GANASTE!,HAI VINTO !,VICTOIRE !
+PONG_DEFEAT,NIEDERLAGE,DEFEAT,DERROTA,SCONFITTA,DÉFAITE
+PONG_ROUND_WIN,Sieg,Win,Victoria,Vittoria,Victoire
+PONG_ROUND_END,Runde beendet,Round over,Ronda terminada,Round terminato,Manche terminée
+PONG_ROUND_SUMMARY,%s (%d:%d) | +%d | Gesamt: %d,%s (%d:%d) | +%d | Total: %d,%s (%d:%d) | +%d | Total: %d,%s (%d:%d) | +%d | Totale: %d,%s (%d:%d) | +%d | Total : %d
+PONG_FINAL_SCORE,Endstand %d:%d | Punkte: %d,Final score %d:%d | Score: %d,Marcador final %d:%d | Puntos: %d,Risultato finale %d:%d | Punti: %d,Score final %d:%d | Points : %d
+PONG_HM_MISSING,Highscore-Manager nicht verfügbar,Highscore manager unavailable,Gestor de puntuaciones no disponible,Gestore record non disponibile,Gestionnaire des scores indisponible
+PONG_RECORD_STAND,Neuer Rekord: %d (vorher: %d),New record: %d (previous: %d),Nuevo récord: %d (anterior: %d),Nuovo record: %d (precedente: %d),Nouveau record : %d (précédent : %d)
+PONG_SAVED_RECORD,Rekord (%s): %d,Record (%s): %d,Récord (%s): %d,Record (%s): %d,Record (%s) : %d
+PONG_SYNC_ONLINE,Online,Online,En línea,Online,En ligne
+PONG_SYNC_LOCAL,Lokal,Local,Local,Locale,Local
+PONG_SAVE_ON_EXIT,Speicherung (%s) beim Verlassen,Saved (%s) on exit,Guardado (%s) al salir,Salvataggio (%s) all'uscita,Enregistrement (%s) à la sortie
+PONG_DIFF_LOCKED,Schwierigkeit: %s,Difficulty: %s,Dificultad: %s,Difficoltà: %s,Difficulté : %s
+PONG_NEXT_ROUND,Nächste Runde,Next Round,Siguiente ronda,Prossimo round,Manche suivante
+PONG_EXIT,Beenden,Exit,Salir,Esci,Quitter
+PONG_LANDSCAPE_ONLY_TITLE,NUR IM QUERFORMAT,LANDSCAPE MODE ONLY,SOLO MODO HORIZONTAL,SOLO MODALITÀ ORIZZONTALE,MODE PAYSAGE UNIQUEMENT
+PONG_ROTATE_LANDSCAPE,Bitte Gerät ins Querformat drehen.,Please rotate device to landscape.,Por favor gira el dispositivo a horizontal.,Ruota il dispositivo in orizzontale.,Veuillez tourner l'appareil en paysage.
+PONG_CONNECTION_LOST,Verbindung zum Server verloren.,Connection to server lost.,Se perdió la conexión con el servidor.,Connessione al server persa.,Connexion au serveur perdue.
+PONG_ROOM_FULL,Raum ist bereits voll.,Room is already full.,La sala ya está llena.,La stanza è già piena.,Le salon est déjà complet.
+PONG_OPPONENT_LEFT,Spieler hat das Spiel verlassen,Player left the game,El jugador ha salido de la partida,Il giocatore ha lasciato la partita,Le joueur a quitté la partie
+PONG_ENTER_CODE_4,Code (4 Ziffern),Code (4 digits),Código (4 dígitos),Codice (4 cifre),Code (4 chiffres)
+PONG_CONNECTING_SERVER,Verbinde mit Server... (~1–3 Sek.),Connecting to server... (~1–3 sec.),Conectando con el servidor... (~1–3 seg.),Connessione al server... (~1–3 sec.),Connexion au serveur... (~1–3 s)
+PONG_SEARCHING_OPPONENT,Suche Gegner... (~1–3 Sek.),Searching for opponent... (~1–3 sec.),Buscando oponente... (~1–3 seg.),Ricerca avversario... (~1–3 sec.),Recherche d'un adversaire... (~1–3 s)
+PONG_WAITING_FRIEND,Warte auf Freund...,Waiting for friend...,Esperando a un amigo...,In attesa di un amico...,En attente d'un ami...
+PONG_JOINING_ROOM,Trete Raum bei...,Joining room...,Uniéndose a la sala...,Accesso alla stanza...,Connexion au salon...
+PONG_OPPONENT_FOUND_CONNECTING,Gegner gefunden! Verbinde...,Opponent found! Connecting...,¡Oponente encontrado! Conectando...,Avversario trovato! Connessione...,Adversaire trouvé ! Connexion...
+PONG_OPPONENT_FOUND_STARTING,Gegner gefunden! Starte Match...,Opponent found! Starting match...,¡Oponente encontrado! Iniciando partida...,Avversario trovato! Avvio partita...,Adversaire trouvé ! Démarrage...
+PONG_OPPONENT_FOUND,Gegner gefunden!,Opponent found!,¡Oponente encontrado!,Avversario trovato!,Adversaire trouvé !
+PONG_STREAK,STREAK,STREAK,RACHA,SERIE,SÉRIE
+PONG_CODE_HINT_4,4-stelliger Code vom Host,4-digit code from host,Código de 4 dígitos del host,Codice a 4 cifre dell'host,Code à 4 chiffres de l'hôte
+PONG_ROUND_WON_BONUS,Runde gewonnen!  +%d,Round won!  +%d,¡Ronda ganada!  +%d,Round vinto!  +%d,Manche gagnée !  +%d
+PONG_STREAK_VALUE,Streak: %d,Streak: %d,Racha: %d,Serie: %d,Série : %d
+PONG_STREAK_KEPT,Deine Streak bleibt erhalten,Your streak is kept,Tu racha se mantiene,La tua serie resta attiva,Ta série est conservée
+PONG_FINAL_NO_POINTS,Endstand %d:%d (Keine Punkte),Final score %d:%d (No points),Marcador final %d:%d (Sin puntos),Risultato finale %d:%d (Nessun punto),Score final %d:%d (Aucun point)
+PONG_SEARCH_AGAIN,Neu suchen,Search again,Buscar de nuevo,Cerca di nuovo,Rechercher à nouveau
+PONG_ROOM_CODE_TITLE,RAUMCODE,ROOM CODE,CÓDIGO DE SALA,CODICE STANZA,CODE DE SALON
+PONG_WAIT_HOST,Warte auf Host...,Waiting for host...,Esperando al host...,In attesa dell'host...,En attente de l'hôte...
+BREAKOUT_SCORE,SCORE %d,SCORE %d,PUNTOS %d,PUNTI %d,SCORE %d
+BREAKOUT_BALLS,BÄLLE %d,BALLS %d,BOLAS %d,PALLE %d,BALLES %d
+BREAKOUT_LIVES,LEBEN %d,LIVES %d,VIDAS %d,VITE %d,VIES %d
+BREAKOUT_DIFFICULTY,SCHWIERIGKEIT: %s,DIFFICULTY: %s,DIFICULTAD: %s,DIFFICOLTÀ: %s,DIFFICULTÉ : %s
+BREAKOUT_GAME_OVER,GAME OVER - Klick zum Neustart,GAME OVER - Click to restart,FIN DEL JUEGO - Haz clic para reiniciar,GAME OVER - Clicca per riavviare,GAME OVER - Cliquez pour recommencer
+BREAKOUT_WIN,GEWONNEN! - Klick zum Neustart,YOU WIN! - Click to restart,¡GANASTE! - Haz clic para reiniciar,HAI VINTO! - Clicca per riavviare,VICTOIRE ! - Cliquez pour recommencer
+BREAKOUT_LAUNCH,Klick / Leertaste zum Starten,Click / Space to launch,Clic / Espacio para lanzar,Clic / Spazio per lanciare,Clic / Espace pour lancer
+BREAKOUT_PORTRAIT_ONLY,NUR HOCHFORMAT,PORTRAIT ONLY,SOLO VERTICAL,SOLO VERTICALE,PORTRAIT UNIQUEMENT
+BREAKOUT_ROTATE_PORTRAIT,Bitte Gerät ins Hochformat drehen,Please rotate device to portrait,Por favor gira el dispositivo a vertical,Ruota il dispositivo in verticale,Veuillez tourner l'appareil en portrait
+TB_ROLE_HEAVY_SHORT,Hoher Schaden · Kurze Weite (Bogen),High Damage · Short Range (Arc),Daño alto · Corto alcance (Arco),Danno alto · Corto raggio (Arco),Dégâts élevés · Courte portée (Arc)
+TB_ROLE_LONG_RANGE,Weitferne / Ganzes Feld · Weniger DMG,Long Range / Full Field · Less DMG,Largo alcance / Todo el campo · Menos daño,Lungo raggio / Tutto il campo · Meno danni,Longue portée / Tout le terrain · Moins de dégâts
+TB_ROLE_NORMAL,Normal · DMG nach Sternen,Normal · DMG by Stars,Normal · Daño según estrellas,Normale · Danni in base alle stelle,Normal · Dégâts selon les étoiles
+TB_BTN_AMMO,MUNITION,AMMO,MUNICIÓN,MUNIZIONI,MUNITIONS
+TB_BTN_FIRE,FEUER,FIRE,FUEGO,FUOCO,FEU
+TB_HEAL_GAINED,%s (+%d HP),%s (+%d HP),%s (+%d HP),%s (+%d HP),%s (+%d PV)
+TB_WAVE_REPAIR,Wellen-Reparatur,Wave Repair,Reparación de oleada,Riparazione ondata,Réparation de vague
+TB_REPAIR_CRATE,Reparatur-Kiste,Repair Crate,Caja de reparación,Cassa di riparazione,Caisse de réparation
+TB_HEAL_CRYSTAL,Heil-Kristall,Healing Crystal,Cristal curativo,Cristallo curativo,Cristal de soin
+TB_STATUS_WAVE_BOSS,WELLE %d (BOSS!) – Dein Zug,WAVE %d (BOSS!) – Your Turn,OLEADA %d (¡JEFE!) – Tu turno,ONDATA %d (BOSS!) – Il tuo turno,VAGUE %d (BOSS !) – Ton tour
+TB_STATUS_WAVE_BOTS,WELLE %d (%d %s) – Dein Zug,WAVE %d (%d %s) – Your Turn,OLEADA %d (%d %s) – Tu turno,ONDATA %d (%d %s) – Il tuo turno,VAGUE %d (%d %s) – Ton tour
+TB_BOT_SINGULAR,Bot,Bot,Bot,Bot,Bot
+TB_BOT_PLURAL,Bots,Bots,Bots,Bot,Bots
+TB_WAVE_WON_NEXT,DU HAST GEWONNEN! Welle %d startet...,YOU WON! Wave %d starting...,¡GANASTE! Iniciando oleada %d...,HAI VINTO! L'ondata %d sta per iniziare...,VICTOIRE ! La vague %d commence...
+TB_STARTER_GRENADE,Startgranate,Starter Grenade,Granada inicial,Granata iniziale,Grenade de base
+TB_STATUS_SELECTED_STARTER,Welle %d – Gewählt: %s (∞),Wave %d – Selected: %s (∞),Oleada %d – Seleccionada: %s (∞),Ondata %d – Selezionata: %s (∞),Vague %d – Sélectionnée : %s (∞)
+TB_STATUS_SELECTED_AMMO,Welle %d – %s [%s] (%d) · %s,Wave %d – %s [%s] (%d) · %s,Oleada %d – %s [%s] (%d) · %s,Ondata %d – %s [%s] (%d) · %s,Vague %d – %s [%s] (%d) · %s
+TB_ROCKET_IN_FLIGHT,Rakete im Flug...,Rocket in flight...,Cohete en vuelo...,Razzo in volo...,Roquette en vol...
+TB_BOSS_FIRING,Boss-Bot zielt präzise & feuert!,Boss Bot aims carefully & fires!,¡El Bot Jefe apunta con precisión y dispara!,Il Bot Boss mira con precisione e spara!,Le Bot Boss vise avec précision et tire !
+TB_BOT_FIRING,Bot %d feuert...,Bot %d firing...,Bot %d disparando...,Bot %d sta sparando...,Le bot %d tire...
+TB_DESTROYED_RESTART,ZERSTÖRT bei Welle %d! Tippen für Neustart,DESTROYED on Wave %d! Tap to restart,¡DESTRUIDO en la oleada %d! Toca para reiniciar,DISTRUTTO all'ondata %d! Tocca per riavviare,DÉTRUIT à la vague %d ! Touche pour recommencer
+TB_BOSS_TURN,Boss-Bot am Zug...,Boss Bot's turn...,Turno del Bot Jefe...,Turno del Bot Boss...,Tour du Bot Boss...
+TB_BOT_TURN,Bot %d am Zug...,Bot %d's turn...,Turno del Bot %d...,Turno del Bot %d...,Tour du bot %d...
+TB_PICKUP_CRATE,"Eingesammelt: %s (%d★, +%d) · %s","Picked up: %s (%d★, +%d) · %s","Recogido: %s (%d★, +%d) · %s","Raccolto: %d★, +%d) · %s","Ramassé : %s (%d★, +%d) · %s"
+TB_PICKUP_CRYSTAL,"Kristall gesammelt: %s (%d★, +%d) · %s","Crystal collected: %s (%d★, +%d) · %s","Cristal recogido: %s (%d★, +%d) · %s","Cristallo raccolto: %s (%d★, +%d) · %s","Cristal collecté : %s (%d★, +%d) · %s"
+TB_AMMO_MODAL_TITLE,MUNITION – DEIN ZUG,AMMO – YOUR TURN,MUNICIÓN – TU TURNO,MUNIZIONI – IL TUO TURNO,MUNITIONS – TON TOUR
+TB_STARTER_DESC,Normal · DMG nach Sternen · Ausgewogene Weite,Normal · DMG by Stars · Balanced Range,Normal · Daño según estrellas · Alcance equilibrado,Normale · Danni in base alle stelle · Gittata equilibrata,Normal · Dégâts selon les étoiles · Portée équilibrée
+TB_UNLIMITED_STAR,★ | unbegrenzt,★ | unlimited,★ | ilimitado,★ | illimitato,★ | illimité
+TB_AMMO_DMG_MULT,%s · %.1fx DMG,%s · %.1fx DMG,%s · %.1fx daño,%s · %.1fx danni,%s · %.1fx dégâts
+TB_LANDSCAPE_ONLY,NUR QUERFORMAT,LANDSCAPE ONLY,SOLO HORIZONTAL,SOLO ORIZZONTALE,PAYSAGE UNIQUEMENT
+TB_ROTATE_LANDSCAPE,Bitte Gerät ins Querformat drehen,Please rotate device to landscape,Por favor gira el dispositivo a horizontal,Ruota il dispositivo in orizzontale,Veuillez tourner l'appareil en paysage
+TB_MY_TANK,Mein Panzer,My Tank,Mi tanque,Il mio carro,Mon char
+TB_BOTS_BAR,Bots (%d),Bots (%d),Bots (%d),Bot (%d),Bots (%d)
+TB_WIND_RIGHT,Wind: %.0f →,Wind: %.0f →,Viento: %.0f →,Vento: %.0f →,Vent : %.0f →
+TB_WIND_LEFT,Wind: ← %.0f,Wind: ← %.0f,Viento: ← %.0f,Vento: ← %.0f,Vent : ← %.0f
+TB_HUD_TOP,Welle %d  |  %s  |  Winkel: %.0f°  |  Kraft: %.0f  |  Punkte: %d,Wave %d  |  %s  |  Angle: %.0f°  |  Power: %.0f  |  Score: %d,Oleada %d  |  %s  |  Ángulo: %.0f°  |  Fuerza: %.0f  |  Puntos: %d,Ondata %d  |  %s  |  Angolo: %.0f°  |  Potenza: %.0f  |  Punti: %d,Vague %d  |  %s  |  Angle : %.0f°  |  Puissance : %.0f  |  Score : %d
+TB_YOU_WON,DU HAST GEWONNEN!,YOU WON!,¡GANASTE!,HAI VINTO!,VICTOIRE !
+TB_WAVE_CLEARED_SCORE,Welle %d geschafft  •  Punkte: %d,Wave %d cleared  •  Score: %d,Oleada %d superada  •  Puntos: %d,Ondata %d completata  •  Punti: %d,Vague %d terminée  •  Score : %d
+TB_BOSS_TAG,BOSS,BOSS,JEFE,BOSS,BOSS
+HUD_SCORE,PUNKTE,SCORE,PUNTOS,PUNTI,SCORE
+GAME_OVER,GAME OVER,GAME OVER,GAME OVER,GAME OVER,GAME OVER
+SNAKE_MOBILE_ONLY,Snake ist nur auf Smartphone/Tablet verfügbar.,Snake is only available on mobile/tablet.,Snake solo está disponible en móvil o tableta.,Snake è disponibile solo su smartphone o tablet.,Snake est disponible uniquement sur mobile ou tablette.
+SNAKE_ROTATE_9_16,Bitte Gerät ins 9:16-Hochformat drehen.,Please rotate device to 9:16 portrait.,Por favor gira el dispositivo a vertical 9:16.,Ruota il dispositivo in verticale 9:16.,Veuillez tourner l'appareil en portrait 9:16.
+SNAKE_PLAY_9_16,Bitte im 9:16-Hochformat spielen.,Please play in 9:16 portrait mode.,Por favor juega en modo vertical 9:16.,Gioca in modalità verticale 9:16.,Veuillez jouer en mode portrait 9:16.
+SNAKE_ROUND_SCORE,RUNDEN-SCORE: %d,ROUND SCORE: %d,PUNTUACIÓN DE RONDA: %d,PUNTEGGIO ROUND: %d,SCORE DE MANCHE : %d
+SNAKE_HM_MISSING,HighscoreManager nicht gefunden,HighscoreManager not found,HighscoreManager no encontrado,HighscoreManager non trovato,HighscoreManager introuvable
+SNAKE_NEW_RECORD,NEUER REKORD: %d (vorher: %d),NEW RECORD: %d (Previous: %d),¡NUEVO RÉCORD: %d (Anterior: %d),NUOVO RECORD: %d (Precedente: %d),NOUVEAU RECORD : %d (Précédent : %d)
+SNAKE_RECORD_KEPT,Rekord bleibt: %d (mehr als %d nötig),Record stays: %d (more than %d needed),El récord sigue siendo: %d (se necesitan más de %d),Il record resta: %d (servono più di %d),Record maintenu : %d (plus de %d nécessaires)
+SNAKE_HM_CHECK_AUTOLOAD,Bitte Autoload / HighscoreManager prüfen,Please check Autoload / HighscoreManager,Por favor revisa Autoload / HighscoreManager,Controlla Autoload / HighscoreManager,Veuillez vérifier Autoload / HighscoreManager
+SNAKE_SYNC_ONLINE,Online-Sync aktiv,Online sync active,Sincronización en línea activa,Sincronizzazione online attiva,Synchro en ligne active
+SNAKE_SYNC_LOCAL,Lokal gespeichert (nicht eingeloggt),Saved locally (not logged in),Guardado localmente (sin iniciar sesión),Salvato in locale (non connesso),Enregistré localement (non connecté)
+SNAKE_GRID,FELD,GRID,CUADRÍCULA,GRIGLIA,GRILLE
+SNAKE_TAP_RESTART,Tippen oder Enter für Neustart,Tap or press Enter to restart,Toca o pulsa Entrar para reiniciar,Tocca o premi Invio per riavviare,Touche ou appuie sur Entrée pour recommencer
+SNAKE_PORTRAIT_ONLY_TITLE,NUR IM 9:16-HOCHFORMAT,9:16 PORTRAIT MODE ONLY,SOLO MODO VERTICAL 9:16,SOLO MODALITÀ VERTICALE 9:16,MODE PORTRAIT 9:16 UNIQUEMENT
+HM_SESSION_EXPIRED_LOGIN,Sitzung abgelaufen – bitte neu anmelden,Session expired – please sign in again,Sesión caducada: inicia sesión de nuevo,Sessione scaduta: accedi di nuovo,Session expirée – veuillez vous reconnecter
+HM_NEW_RECORD_SYNCING,Neuer Rekord – wird synchronisiert...,New record – syncing...,Nuevo récord: sincronizando...,Nuovo record: sincronizzazione in corso...,Nouveau record – synchronisation en cours...
+HM_SAVED_OFFLINE,Offline gespeichert – wartet auf Login,Saved offline – waiting for login,Guardado sin conexión: esperando inicio de sesión,Salvato offline: in attesa di accesso,Enregistré hors ligne – en attente de connexion
+HM_LOGGED_OUT_LOCAL,Abgemeldet – lokale Rekorde aktiv,Signed out – local records active,Sesión cerrada: récords locales activos,Disconnesso: record locali attivi,Déconnecté – records locaux actifs
+HM_SYNCED,Synchronisiert,Synced,Sincronizado,Sincronizzato,Synchronisé
+HM_UPLOADING,Lade Highscores hoch...,Uploading highscores...,Subiendo puntuaciones...,Caricamento record in corso...,Envoi des scores en cours...
+HM_UPLOAD_FAILED_LOCAL,Upload fehlgeschlagen (lokal gespeichert),Upload failed (saved locally),Error al subir (guardado localmente),Caricamento fallito (salvato in locale),Échec de l'envoi (enregistré localement)
+HM_SESSION_EXPIRED_LOCAL,Sitzung abgelaufen – lokal gespeichert,Session expired – saved locally,Sesión caducada: guardado localmente,Sessione scaduta: salvato in locale,Session expirée – enregistré localement
+HM_SYNC_FAILED_CODE,Sync fehlgeschlagen (%d) – bleibt ausstehend,Sync failed (%d) – remains pending,Error de sincronización (%d): sigue pendiente,Sincronizzazione fallita (%d): resta in sospeso,Échec de la synchro (%d) – en attente
+HM_DEFAULT_PLAYER,Spieler,Player,Jugador,Giocatore,Joueur
+AUTH_TITLE_REGISTER,ACCOUNT REGISTRIEREN,REGISTER ACCOUNT,REGISTRAR CUENTA,REGISTRA ACCOUNT,CRÉER UN COMPTE
+AUTH_TITLE_LOGIN,SPIELER-LOGIN,PLAYER LOGIN,INICIO DE SESIÓN,ACCESSO GIOCATORE,CONNEXION JOUEUR
+AUTH_TAB_LOGIN,Anmelden,Sign In,Iniciar sesión,Accedi,Connexion
+AUTH_TAB_REGISTER,Registrieren,Register,Registrarse,Registrati,Inscription
+AUTH_PLACEHOLDER_EMAIL,E-Mail-Adresse,Email address,Correo electrónico,Indirizzo e-mail,Adresse e-mail
+AUTH_PLACEHOLDER_USERNAME,Benutzername (eindeutig),Username (unique),Nombre de usuario (único),Nome utente (univoco),Nom d'utilisateur (unique)
+AUTH_PLACEHOLDER_PASSWORD,Passwort,Password,Contraseña,Password,Mot de passe
+AUTH_BTN_REGISTER,Registrieren,Register,Registrarse,Registrati,Inscription
+AUTH_BTN_LOGIN,Anmelden,Sign In,Iniciar sesión,Accedi,Connexion
+AUTH_BTN_LOGOUT,Abmelden,Sign Out,Cerrar sesión,Esci,Déconnexion
+AUTH_BTN_DELETE_ACCOUNT,Account löschen,Delete Account,Eliminar cuenta,Elimina account,Supprimer le compte
+AUTH_DELETE_HINT_OPEN,"Bitte schreibe mindestens ein bis zwei Sätze als Begründung (min. %d Zeichen), warum du deinen Account löschen möchtest.",Please write at least one or two sentences as a reason (min. %d characters) why you want to delete your account.,Escribe al menos una o dos frases como motivo (mín. %d caracteres) por el que deseas eliminar tu cuenta.,Scrivi almeno una o due frasi come motivazione (min. %d caratteri) per cui vuoi eliminare il tuo account.,Veuillez écrire au moins une ou deux phrases pour expliquer (min. %d caractères) pourquoi vous souhaitez supprimer votre compte.
+AUTH_DELETE_HINT_DEFAULT,"Bitte begründe deinen Löschwunsch ausführlich (mindestens ein bis zwei Sätze, min. %d Zeichen).","Please explain your deletion request in detail (at least one or two sentences, min. %d characters).","Explica tu solicitud de eliminación en detalle (al menos una o dos frases, mín. %d caracteres).","Spiega in dettaglio la tua richiesta di eliminazione (almeno una o due frasi, min. %d caratteri).","Veuillez expliquer votre demande de suppression en détail (au moins une ou deux phrases, min. %d caractères)."
+AUTH_DELETE_REASON_PLACEHOLDER,Schreibe hier mindestens ein bis zwei Sätze zur Begründung...,Write at least one or two sentences for your reason here...,Escribe aquí al menos una o dos frases como motivo...,Scrivi qui almeno una o due frasi per la motivazione...,Écrivez ici au moins une ou deux phrases pour expliquer...
+AUTH_BTN_DELETE_SUBMIT,Löschantrag absenden,Submit Deletion Request,Enviar solicitud de eliminación,Invia richiesta di eliminazione,Envoyer la demande de suppression
+AUTH_BTN_DELETE_CANCEL,Löschen abbrechen,Cancel Deletion,Cancelar eliminación,Annulla eliminazione,Annuler la suppression
+AUTH_BTN_BACK,Zurück,Back,Volver,Indietro,Retour
+AUTH_ERR_SESSION_EXPIRED,Sitzung abgelaufen – bitte neu anmelden.,Session expired – please sign in again.,Sesión caducada: inicia sesión de nuevo.,Sessione scaduta: accedi di nuovo.,Session expirée – veuillez vous reconnecter.
+AUTH_MSG_LOGGED_OUT,Du wurdest abgemeldet. Neue Punkte werden lokal gespeichert.,You have been signed out. New scores are saved locally.,Has cerrado sesión. Las nuevas puntuaciones se guardan localmente.,Sei stato disconnesso. I nuovi punti vengono salvati in locale.,Vous avez été déconnecté. Les nouveaux scores sont enregistrés localement.
+AUTH_SESSION_ACTIVE,Aktiver Account: %s (angemeldet),Active account: %s (signed in),Cuenta activa: %s (sesión iniciada),Account attivo: %s (acceduto),Compte actif : %s (connecté)
+AUTH_SESSION_GUEST,Nicht angemeldet (Offline-/Gast-Modus),Not signed in (offline / guest mode),Sin iniciar sesión (modo sin conexión / invitado),Non connesso (modalità offline / ospite),Non connecté (mode hors ligne / invité)
+AUTH_ERR_PASSWORD_LEN,Passwort muss mindestens %d Zeichen lang sein.,Password must be at least %d characters long.,La contraseña debe tener al menos %d caracteres.,La password deve contenere almeno %d caratteri.,Le mot de passe doit contenir au moins %d caractères.
+AUTH_ERR_USERNAME_FORMAT,"Benutzername: %d–%d Zeichen (nur A–Z, 0–9, _, -).","Username: %d–%d characters (A–Z, 0–9, _, - only).","Nombre de usuario: %d–%d caracteres (solo A–Z, 0–9, _, -).","Nome utente: %d–%d caratteri (solo A–Z, 0–9, _, -).","Nom d'utilisateur : %d–%d caractères (A–Z, 0–9, _, - uniquement)."
+AUTH_ERR_EMAIL_INVALID,Bitte eine gültige E-Mail-Adresse eingeben.,Please enter a valid email address.,Introduce una dirección de correo electrónico válida.,Inserisci un indirizzo e-mail valido.,Veuillez saisir une adresse e-mail valide.
+AUTH_STATUS_CHECKING_UNIQUE,Prüfe Benutzername & E-Mail...,Checking username & email...,Comprobando nombre de usuario y correo...,Controllo nome utente ed e-mail...,Vérification du nom d'utilisateur et de l'e-mail...
+AUTH_ERR_NETWORK_CODE,Netzwerkfehler beim Senden (%d).,Network error while sending (%d).,Error de red al enviar (%d).,Errore di rete durante l'invio (%d).,Erreur réseau lors de l'envoi (%d).
+AUTH_ERR_EMAIL_EMPTY,Bitte E-Mail-Adresse eingeben.,Please enter an email address.,Introduce una dirección de correo electrónico.,Inserisci un indirizzo e-mail.,Veuillez saisir une adresse e-mail.
+AUTH_STATUS_CONNECTING,Verbinde mit Server...,Connecting to server...,Conectando con el servidor...,Connessione al server...,Connexion au serveur...
+AUTH_ERR_PROFILE_SAVE_CODE,Profil konnte nicht gespeichert werden (%d).,Profile could not be saved (%d).,No se pudo guardar el perfil (%d).,Impossibile salvare il profilo (%d).,Impossible d'enregistrer le profil (%d).
+AUTH_ERR_PROFILE_LOAD_CODE,Profil konnte nicht geladen werden (%d).,Profile could not be loaded (%d).,No se pudo cargar el perfil (%d).,Impossibile caricare il profilo (%d).,Impossible de charger le profil (%d).
+AUTH_ERR_NO_CONNECTION_LOCAL,Keine Serververbindung. Lokales Spielen bleibt aktiv.,No server connection. Local play remains active.,Sin conexión al servidor. El juego local sigue activo.,Nessuna connessione al server. Il gioco locale resta attivo.,Aucune connexion au serveur. Le jeu local reste actif.
+AUTH_ERR_CHECK_FAILED_CODE,Prüfung fehlgeschlagen (%d),Check failed (%d),Error en la comprobación (%d),Controllo fallito (%d),Échec de la vérification (%d)
+AUTH_ERR_USER_OR_EMAIL_TAKEN,Benutzername oder E-Mail ist bereits vergeben.,Username or email is already taken.,El nombre de usuario o el correo ya están en uso.,Nome utente o e-mail già in uso.,Ce nom d'utilisateur ou cette e-mail est déjà utilisé.
+AUTH_STATUS_CREATING_ACCOUNT,Erstelle Account...,Creating account...,Creando cuenta...,Creazione account in corso...,Création du compte...
+AUTH_ERR_SIGNUP_FAILED,Registrierung fehlgeschlagen.,Registration failed.,Error en el registro.,Registrazione fallita.,Échec de l'inscription.
+AUTH_MSG_CONFIRM_EMAIL,Account erstellt! Bitte E-Mail bestätigen und dann anmelden.,Account created! Please confirm your email and then sign in.,¡Cuenta creada! Confirma tu correo y luego inicia sesión.,Account creato! Conferma l'e-mail e poi accedi.,Compte créé ! Veuillez confirmer votre e-mail puis vous connecter.
+AUTH_ERR_LOGIN_FAILED,Anmeldung fehlgeschlagen.,Sign in failed.,Error al iniciar sesión.,Accesso fallito.,Échec de la connexion.
+AUTH_ERR_INVALID_SERVER_RESPONSE,Ungültige Login-Antwort vom Server.,Invalid login response from server.,Respuesta de inicio de sesión no válida del servidor.,Risposta di accesso non valida dal server.,Réponse de connexion non valide du serveur.
+AUTH_ERR_UNKNOWN_FLOW,Unbekannter Vorgang.,Unknown action.,Acción desconocida.,Azione sconosciuta.,Action inconnue.
+AUTH_MSG_LOGIN_SUCCESS,Erfolgreich angemeldet als %s!,Signed in successfully as %s!,¡Sesión iniciada como %s!,Accesso effettuato come %s!,Connecté en tant que %s !
+AUTH_ERR_DELETE_REASON_LEN,Bitte schreibe mindestens ein bis zwei Sätze als Begründung (mindestens %d Zeichen).,Please write at least one or two sentences as a reason (at least %d characters).,Escribe al menos una o dos frases como motivo (mín. %d caracteres).,Scrivi almeno una o due frasi come motivazione (almeno %d caratteri).,Veuillez écrire au moins une ou deux phrases pour expliquer (min. %d caractères).
+AUTH_STATUS_SENDING_DELETE,Löschantrag mit Begründung wird gesendet...,Sending deletion request with reason...,Enviando solicitud de eliminación con motivo...,Invio richiesta di eliminazione con motivazione...,Envoi de la demande de suppression avec motif...
+AUTH_ERR_DELETE_NETWORK_CODE,Netzwerkfehler beim Senden des Löschantrags (%d).,Network error while sending deletion request (%d).,Error de red al enviar la solicitud de eliminación (%d).,Errore di rete durante l'invio della richiesta di eliminazione (%d).,Erreur réseau lors de l'envoi de la demande de suppression (%d).
+AUTH_ERR_DELETE_NO_CONNECTION,Keine Serververbindung beim Senden des Löschantrags.,No server connection while sending deletion request.,Sin conexión al servidor al enviar la solicitud de eliminación.,Nessuna connessione al server durante l'invio della richiesta di eliminazione.,Aucune connexion au serveur lors de l'envoi de la demande de suppression.
+AUTH_MSG_DELETE_SENT,Dein Löschantrag inklusive Begründung wurde gesendet und wird geprüft.,Your deletion request including your reason has been sent and will be reviewed.,Tu solicitud de eliminación junto con el motivo se ha enviado y será revisada.,La tua richiesta di eliminazione con motivazione è stata inviata e sarà esaminata.,Votre demande de suppression ainsi que votre motif ont été envoyés et seront examinés.
+AUTH_ERR_DELETE_FAILED_CODE,Löschantrag fehlgeschlagen (%d).,Deletion request failed (%d).,Error en la solicitud de eliminación (%d).,Richiesta di eliminazione fallita (%d).,Échec de la demande de suppression (%d).
+ARENA_DESERT,Wüste,Desert,Desierto,Deserto,Désert
+ARENA_SNOW,Schneefeld,Snowfield,Campo nevado,Campo innevato,Champ de neige
+ARENA_CYBER,Cyber-Grid,Cyber Grid,Cuadrícula cyber,Griglia cyber,Grille cyber
+ARENA_VOLCANO,Vulkan,Volcano,Volcán,Vulcano,Volcan
+ARENA_OUTER_RING,Außenring,Outer Ring,Anillo exterior,Anello esterno,Anneau extérieur
+TANK_BTN_FIRE,FEUER,FIRE,FUEGO,FUOCO,FEU
+TANK_BTN_ULT,ULT,ULT,ULT,ULT,ULT
+TANK_BTN_ULT_ARMED,ULT!,ULT!,¡ULT!,ULT!,ULT !
+TANK_MODE_ULT_CLICK,ULT KLICK,ULT CLICK,CLIC ULT,CLIC ULT,CLIC ULT
+TANK_MODE_FLAT,FLACH,FLAT,PLANO,PIANO,PLAT
+TANK_HUD_INFO,Leben %d    Punkte %d    %s    %s [%s],Lives %d    Score %d    %s    %s [%s],Vidas %d    Puntos %d    %s    %s [%s],Vite %d    Punti %d    %s    %s [%s],Vies %d    Score %d    %s    %s [%s]
+TANK_BTN_REVIVE_AD,WIEDERBELEBEN (AD),REVIVE (AD),REVIVIR (ANUNCIO),RIVIVI (ANNUNCIO),RÉANIMER (PUB)
+TANK_WAVE_BANNER,WELLE %d,WAVE %d,OLEADA %d,ONDATA %d,VAGUE %d
+TANK_SHIELD_TAG,SCHILD %.1fs,SHIELD %.1fs,ESCUDO %.1fs,SCUDO %.1fs,BOUCLIER %.1fs
+TANK_HUD_INFO_EXT,Leben %d  •  Punkte %d  •  Welle %d  •  %s (%s) [%s]%s%s,Lives %d  •  Score %d  •  Wave %d  •  %s (%s) [%s]%s%s,Vidas %d  •  Puntos %d  •  Oleada %d  •  %s (%s) [%s]%s%s,Vite %d  •  Punti %d  •  Ondata %d  •  %s (%s) [%s]%s%s,Vies %d  •  Score %d  •  Vague %d  •  %s (%s) [%s]%s%s
+TANK_GAME_OVER,"GAME OVER
+Pause-Menü → Spiel neustarten","GAME OVER
+Pause Menu → Restart Game","FIN DEL JUEGO
+Menú de pausa → Reiniciar partida","GAME OVER
+Menu pausa → Riavvia partita","GAME OVER
+Menu pause → Recommencer la partie"
+TANK_TITLE,PANZER-AUSWAHL,TANK SELECTION,SELECCIÓN DE TANQUES,SELEZIONE CARRI,SÉLECTION DE CHARS
+TANK_MY_TANK,MEIN PANZER,MY TANK,MI TANQUE,IL MIO CARRO,MON CHAR
+TANK_STATS,HP: %d  |  Tempo: %d  |  Schaden: %d,HP: %d  |  Speed: %d  |  Damage: %d,PS: %d  |  Velocidad: %d  |  Daño: %d,PV: %d  |  Velocità: %d  |  Danno: %d,PV : %d  |  Vitesse : %d  |  Dégâts : %d
+TANK_P2,SPIELER 2,PLAYER 2,JUGADOR 2,GIOCATORE 2,JOUEUR 2
+TANK_MODE_FRIEND,Modus: Gegen Freund,Mode: Vs Friend,Modo: Contra amigo,Modalità: Contro amico,Mode : Contre ami
+TANK_ENEMY_APPEARANCE,GEGNER-OPTIK,ENEMY APPEARANCE,APARIENCIA ENEMIGA,ASPETTO NEMICO,APPARENCE ENNEMIE
+TANK_ENEMY_DIFF_HINT,KI-Stärke folgt Schwierigkeit,AI strength follows difficulty,La IA sigue la dificultad,L'IA segue la difficoltà,L'IA suit la difficulté
+TANK_MODE_BOT,Modus: Gegen Bot,Mode: Vs Bot,Modo: Contra bot,Modalità: Contro bot,Mode : Contre bot
+TANK_VIEW_FREE,Ansicht: Freie Arena,View: Free Arena,Vista: Arena libre,Visuale: Arena libera,Vue : Arène libre
+TANK_VIEW_FLAT,Ansicht: Flachland,View: Flatland,Vista: Llanura,Visuale: Pianura,Vue : Plaine
+TANK_PREVIEW_FREE,Freie Arena + Hindernisse,Free Arena + Obstacles,Arena libre + Obstáculos,Arena libera + Ostacoli,Arène libre + Obstacles
+TANK_PREVIEW_FLAT,Flachland-Duell (2D-Gelände),Flatland Duel (2D Terrain),Duelo en llanura (terreno 2D),Duello in pianura (terreno 2D),Duel en plaine (terrain 2D)
+FLAT_TITLE,FLACHLAND-DUELL,FLATLAND DUEL,DUELO EN LLANURA,DUELLO IN PIANURA,DUEL EN PLAINE
+FLAT_SUBTITLE,2D-Geländekampf mit Schusswinkel & Kraft,2D terrain battle with angle & power,Combate en terreno 2D con ángulo y potencia,Battaglia su terreno 2D con angolazione e potenza,Combat sur terrain 2D avec angle et puissance
+FLAT_HUD_TOP,Welle %d  |  %s  |  Winkel: %.0f°  |  Kraft: %.0f  |  Punkte: %d,Wave %d  |  %s  |  Angle: %.0f°  |  Power: %.0f  |  Score: %d,Oleada %d  |  %s  |  Ángulo: %.0f°  |  Fuerza: %.0f  |  Puntos: %d,Ondata %d  |  %s  |  Angolo: %.0f°  |  Potenza: %.0f  |  Punti: %d,Vague %d  |  %s  |  Angle : %.0f°  |  Puissance : %.0f  |  Score : %d
+FLAT_YOUR_TURN,Dein Zug,Your Turn,Tu turno,Il tuo turno,Ton tour
+FLAT_ENEMY_TURN,Gegner am Zug...,Enemy's turn...,Turno del enemigo...,Turno del nemico...,Tour de l'ennemi...
+FLAT_SHOT_IN_FLIGHT,Projektil im Flug...,Shot in flight...,Proyectil en vuelo...,Proiettile in volo...,Projectile en vol...
+FLAT_BTN_FIRE,FEUER,FIRE,FUEGO,FUOCO,FEU
+FLAT_WIND_NONE,Wind: 0,Wind: 0,Viento: 0,Vento: 0,Vent : 0
+FLAT_WIND_LEFT,Wind: ← %.0f,Wind: ← %.0f,Viento: ← %.0f,Vento: ← %.0f,Vent : ← %.0f
+FLAT_WIND_RIGHT,Wind: %.0f →,Wind: %.0f →,Viento: %.0f →,Vento: %.0f →,Vent : %.0f →
+FLAT_ROUND_WIN,Welle %d geschafft! +%d Punkte,Wave %d cleared! +%d points,¡Oleada %d superada! +%d puntos,Ondata %d completata! +%d punti,Vague %d réussie ! +%d points
+FLAT_GAME_OVER,GAME OVER – Tippen zum Neustart,GAME OVER – Tap to restart,FIN DEL JUEGO – Toca para reiniciar,GAME OVER – Tocca per riavviare,GAME OVER – Touche pour recommencer
+FLAT_VICTORY,SIEG! Alle Wellen geschafft,VICTORY! All waves cleared,¡VICTORIA! Todas las oleadas superadas,VITTORIA! Tutte le ondate completate,VICTOIRE ! Toutes les vagues terminées
+BT_ROUND_SCORE,Runden-Score: %d,Round Score: %d,Puntuación de ronda: %d,Punteggio round: %d,Score de manche : %d
+BT_NEW_RECORD,NEUER REKORD: %d (vorher: %d),NEW RECORD: %d (Previous: %d),¡NUEVO RÉCORD: %d (Anterior: %d),NUOVO RECORD: %d (Precedente: %d),NOUVEAU RECORD : %d (Précédent : %d)
+BT_RECORD_KEPT,Rekord bleibt: %d (mehr als %d nötig),Record stays: %d (more than %d needed),El récord sigue siendo: %d (se necesitan más de %d),Il record resta: %d (servono più di %d),Record maintenu : %d (plus de %d nécessaires)
+BT_NO_HM_LOCAL,HighscoreManager nicht gefunden – nur lokal gespeichert,HighscoreManager not found – saved locally only,HighscoreManager no encontrado – guardado solo localmente,HighscoreManager non trovato – salvato solo in locale,HighscoreManager introuvable – enregistré localement uniquement
+BT_ONLINE_SYNC,Online-Sync aktiv,Online sync active,Sincronización en línea activa,Sincronizzazione online attiva,Synchro en ligne active
+BT_LOCAL_ONLY,Lokal gespeichert (nicht eingeloggt),Saved locally (not logged in),Guardado localmente (sin iniciar sesión),Salvato in locale (non connesso),Enregistré localement (non connecté)
+BT_COMBO_POPUP,COMBO x%d  +%d,COMBO x%d  +%d,COMBO x%d  +%d,COMBO x%d  +%d,COMBO x%d  +%d
+BT_GRAVITY_DROP,GRAVITY DROP!,GRAVITY DROP!,¡CAÍDA POR GRAVEDAD!,CADUTA GRAVITÀ!,CHUTE GRAVITÉ !
+BT_HUD_SCORE,PUNKTE  %d,SCORE  %d,PUNTOS  %d,PUNTI  %d,SCORE  %d
+BT_HUD_BEST,REKORD  %d,BEST  %d,RÉCORD  %d,RECORD  %d,RECORD  %d
+BT_HUD_GRAV,GRAV: %d,GRAV: %d,GRAV: %d,GRAV: %d,GRAV : %d
+BT_HUD_COMBO,COMBO x%d,COMBO x%d,COMBO x%d,COMBO x%d,COMBO x%d
+BT_NO_MOVES,KEIN ZUG MEHR,NO MOVES LEFT,SIN MOVIMIENTOS,NESSUNA MOSSA,PLUS DE COUPS
+BT_RECORD_SIMPLE,Rekord: %d,Record: %d,Récord: %d,Record: %d,Record : %d
+BT_RESTART_HINT,Tippen oder Klicken für neue Runde,Tap or click for a new round,Toca o haz clic para una nueva ronda,Tocca o fai clic per un nuovo round,Touche ou clique pour une nouvelle manche
+TD_HM_MISSING,HighscoreManager nicht gefunden,HighscoreManager not found,HighscoreManager no encontrado,HighscoreManager non trovato,HighscoreManager introuvable
+TD_HM_HINT,Bitte Autoload / HighscoreManager prüfen,Please check Autoload / HighscoreManager,Por favor revisa Autoload / HighscoreManager,Controlla Autoload / HighscoreManager,Veuillez vérifier Autoload / HighscoreManager
+TD_NEW_RECORD,NEUER REKORD: %d (vorher: %d),NEW RECORD: %d (Previous: %d),¡NUEVO RÉCORD: %d (Anterior: %d),NUOVO RECORD: %d (Precedente: %d),NOUVEAU RECORD : %d (Précédent : %d)
+TD_RECORD_KEPT,Rekord bleibt: %d (mehr als %d nötig),Record stays: %d (more than %d needed),El récord sigue siendo: %d (se necesitan más de %d),Il record resta: %d (servono più di %d),Record maintenu : %d (plus de %d nécessaires)
+TD_SYNC_ONLINE,Online-Sync aktiv,Online sync active,Sincronización en línea activa,Sincronizzazione online attiva,Synchro en ligne active
+TD_SYNC_LOCAL,Lokal gespeichert (nicht eingeloggt),Saved locally (not logged in),Guardado localmente (sin iniciar sesión),Salvato in locale (non connesso),Enregistré localement (non connecté)
+TD_TOWER_RAPID_NAME,Schnellfeuer,Rapid Fire,Fuego rápido,Fuoco rapido,Tir rapide
+TD_TOWER_RAPID_DESC,Schnelle Schüsse auf einzelne Ziele.,Fast shots against single targets.,Disparos rápidos a un solo objetivo.,Colpi rapidi su singoli bersagli.,Tirs rapides sur cibles uniques.
+TD_TOWER_EXPLOSIVE_NAME,Sprengturm,Explosive Tower,Torre explosiva,Torre esplosiva,Tour explosive
+TD_TOWER_EXPLOSIVE_DESC,Flächenschaden im Explosionsradius.,Area damage within blast radius.,Daño de área en el radio de explosión.,Danni ad area nel raggio d'esplosione.,Dégâts de zone dans le rayon d'explosion.
+TD_TOWER_PULSE_NAME,Impulsturm,Pulse Tower,Torre de pulso,Torre a impulsi,Tour à impulsion
+TD_TOWER_PULSE_DESC,Verlangsamt Gegner und trifft im Umkreis.,Slows enemies and hits nearby.,Ralentiza enemigos y golpea cerca.,Rallenta i nemici e colpisce nei paraggi.,Ralentit les ennemis et touche à proximité.
+TD_TOWER_PIERCE_NAME,Durchschlag,Pierce Tower,Torre perforante,Torre perforante,Tour perforante
+TD_TOWER_PIERCE_DESC,"Hoher Schaden, ignoriert Rüstung.","High damage, ignores armor.","Alto daño, ignora armadura.","Danni elevati, ignora l'armatura.","Gros dégâts, ignore le blindage."
+TD_MSG_BUILD_HINT,"Tippe auf einen Bauplatz (+), um einen Turm zu bauen.",Tap a build spot (+) to build a tower.,Toca un espacio (+) para construir una torre.,Tocca uno spazio (+) per costruire una torre.,Touche un emplacement (+) pour construire une tour.
+TD_MSG_TOWER_SELECTED,Turm ausgewählt: %s,Tower selected: %s,Torre seleccionada: %s,Torre selezionata: %s,Tour sélectionnée : %s
+TD_MSG_NO_COINS,Nicht genug Münzen!,Not enough coins!,¡No hay suficientes monedas!,Monete insufficienti!,Pas assez de pièces !
+TD_MSG_TOWER_BUILT,%s gebaut!,%s built!,¡%s construida!,%s costruita!,%s construite !
+TD_MSG_SELECT_TOWER_FIRST,Wähle zuerst einen Turm auf der Karte.,Select a tower on the map first.,Selecciona primero una torre en el mapa.,Seleziona prima una torre sulla mappa.,Sélectionne d'abord une tour sur la carte.
+TD_MSG_MAX_LEVEL,Maximale Turmstufe erreicht!,Maximum tower level reached!,¡Nivel máximo de torre alcanzado!,Livello massimo della torre raggiunto!,Niveau maximum de la tour atteint !
+TD_MSG_NO_COINS_UPGRADE,Nicht genug Münzen für Upgrade!,Not enough coins for upgrade!,¡No hay suficientes monedas para mejorar!,Monete insufficienti per il potenziamento!,Pas assez de pièces pour l'amélioration !
+TD_MSG_TOWER_UPGRADED,Turm auf Stufe %d aufgewertet!,Tower upgraded to level %d!,¡Torre mejorada al nivel %d!,Torre potenziata al livello %d!,Tour améliorée au niveau %d !
+TD_MSG_TOWER_SOLD,Turm verkauft (+%d Münzen).,Tower sold (+%d coins).,Torre vendida (+%d monedas).,Torre venduta (+%d monete).,Tour vendue (+%d pièces).
+TD_MSG_CORE_FULL,Der Kern ist bereits voll repariert.,The core is already at full health.,El núcleo ya está al máximo de vida.,Il nucleo ha già vita piena.,Le noyau est déjà à pleine santé.
+TD_MSG_REPAIR_COOLDOWN,Reparatur ist noch im Cooldown.,Repair is still on cooldown.,La reparación sigue en enfriamiento.,Riparazione ancora in ricarica.,La réparation est encore en recharge.
+TD_MSG_REPAIR_COST,Nicht genug Münzen für Reparatur (45).,Not enough coins for repair (45).,¡No hay suficientes monedas para reparar (45)!,Monete insufficienti per riparare (45).,Pas assez de pièces pour réparer (45).
+TD_MSG_CORE_REPAIRED,Kern repariert (+3 HP)!,Core repaired (+3 HP)!,¡Núcleo reparado (+3 PS)!,Nucleo riparato (+3 PV)!,Noyau réparé (+3 PV) !
+TD_MSG_PULSE_DURING_WAVE,Energieimpuls nur während einer Welle gegen Gegner möglich.,Energy pulse only works against enemies during a wave.,El pulso de energía solo funciona contra enemigos en una oleada.,L'impulso energetico funziona solo contro i nemici durante un'ondata.,L'impulsion d'énergie ne fonctionne que contre les ennemis pendant une vague.
+TD_MSG_PULSE_COOLDOWN,Energieimpuls ist noch im Cooldown.,Energy pulse is still on cooldown.,El pulso de energía sigue en enfriamiento.,L'impulso energetico è ancora in ricarica.,L'impulsion d'énergie est encore en recharge.
+TD_MSG_PULSE_COST,Nicht genug Münzen für Energieimpuls (60).,Not enough coins for energy pulse (60).,¡No hay suficientes monedas para el pulso de energía (60)!,Monete insufficienti per l'impulso energetico (60).,Pas assez de pièces pour l'impulsion d'énergie (60).
+TD_MSG_PULSE_USED,Energieimpuls ausgelöst!,Energy pulse triggered!,¡Pulso de energía activado!,Impulso energetico attivato!,Impulsion d'énergie déclenchée !
+TD_MSG_BOSS_WAVE,Welle %d – Boss-Welle!,Wave %d – Boss Wave!,Oleada %d: ¡Oleada de jefe!,Ondata %d – Ondata boss!,Vague %d – Vague de boss !
+TD_MSG_WAVE_START,Welle %d gestartet!,Wave %d started!,¡Oleada %d iniciada!,Ondata %d avviata!,Vague %d lancée !
+TD_MSG_WAVE_CLEARED,Welle %d geschafft! Bonus: +%d Münzen.,Wave %d cleared! Bonus: +%d coins.,¡Oleada %d superada! Bonificación: +%d monedas.,Ondata %d completata! Bonus: +%d monete.,Vague %d réussie ! Bonus : +%d pièces.
+TD_QUIT,MENÜ,MENU,MENÚ,MENÙ,MENU
+TD_TITLE,KERNVERTEIDIGUNG,CORE DEFENSE,DEFENSA DEL NÚCLEO,DIFESA DEL NUCLEO,DÉFENSE DU NOYAU
+TD_SUBTITLE,Schütze den Kern vor anrückenden Wellen,Protect the core from incoming waves,Protege el núcleo de las oleadas entrantes,Proteggi il nucleo dalle ondate in arrivo,Protège le noyau contre les vagues entrantes
+TD_DIFFICULTY,SCHWIERIGKEIT,DIFFICULTY,DIFICULTAD,DIFFICOLTÀ,DIFFICULTÉ
+TD_WAVES_COUNT,WELLENANZAHL,WAVE COUNT,CANTIDAD DE OLEADAS,NUMERO ONDATE,NOMBRE DE VAGUES
+TD_WAVES_N,%d Wellen,%d Waves,%d Oleadas,%d Ondate,%d Vagues
+TD_ENDLESS,ENDLOS,ENDLESS,INFINITO,INFINITO,INFINI
+TD_AUTO_WAVES_ON,Auto-Wellen: AN,Auto-Waves: ON,Auto-oleadas: ACTIVADO,Auto-ondate: ATTIVO,Vagues auto : ACTIVÉ
+TD_AUTO_WAVES_OFF,Auto-Wellen: AUS,Auto-Waves: OFF,Auto-oleadas: DESACTIVADO,Auto-ondate: DISATTIVO,Vagues auto : DÉSACTIVÉ
+TD_START_GAME,SPIEL STARTEN,START GAME,INICIAR JUEGO,AVVIA PARTITA,LANCER LA PARTIE
+TD_DESC_EASY,"Leicht: Mehr Startmünzen & Kern-HP, schwächere Gegner.","Easy: More starting coins & core HP, weaker enemies.","Fácil: Más monedas iniciales y PS del núcleo, enemigos más débiles.","Facile: Più monete iniziali e PV nucleo, nemici più deboli.","Facile : Plus de pièces de départ et de PV noyau, ennemis plus faibles."
+TD_DESC_NORMAL,Normal: Ausgewogene Werte für eine klassische Partie.,Normal: Balanced stats for a classic run.,Normal: Estadísticas equilibradas para una partida clásica.,Normale: Valori bilanciati per una partita classica.,Normal : Statistiques équilibrées pour une partie classique.
+TD_DESC_HARD,"Schwer: Weniger Startmünzen & Kern-HP, stärkere Gegner.","Hard: Fewer starting coins & core HP, stronger enemies.","Difícil: Menos monedas iniciales y PS del núcleo, enemigos más fuertes.","Difficile: Meno monete iniziali e PV nucleo, nemici più forti.","Difficile : Moins de pièces de départ et de PV noyau, ennemis plus forts."
+TD_START_INFO,ESC oder Menü oben rechts kehrt zum Hauptmenü zurück.,ESC or Menu top-right returns to the main menu.,ESC o Menú arriba a la derecha vuelve al menú principal.,ESC o Menù in alto a destra torna al menu principale.,ÉCHAP ou Menu en haut à droite revient au menu principal.
+TD_BOSS,BOSS,BOSS,JEFE,BOSS,BOSS
+TD_COINS,Münzen: %d,Coins: %d,Monedas: %d,Monete: %d,Pièces : %d
+TD_CORE,Kern: %d/%d,Core: %d/%d,Núcleo: %d/%d,Nucleo: %d/%d,Noyau : %d/%d
+TD_WAVE_CUR,Welle %d,Wave %d,Oleada %d,Ondata %d,Vague %d
+TD_SELECT_TOWER,TURM WÄHLEN,SELECT TOWER,ELEGIR TORRE,SCEGLI TORRE,CHOISIR TOUR
+TD_TOWER_LEVEL,%s (Stufe %d),%s (Level %d),%s (Nivel %d),%s (Livello %d),%s (Niveau %d)
+TD_DAMAGE,Schaden: %d,Damage: %d,Daño: %d,Danno: %d,Dégâts : %d
+TD_RANGE,Reichweite: %d,Range: %d,Alcance: %d,Portata: %d,Portée : %d
+TD_MAX_LEVEL,MAX. STUFE,MAX LEVEL,NIVEL MÁX.,LIVELLO MAX,NIVEAU MAX
+TD_UPGRADE,Upgrade (%d),Upgrade (%d),Mejorar (%d),Potenzia (%d),Améliorer (%d)
+TD_SELL,Verkaufen (+%d),Sell (+%d),Vender (+%d),Vendi (+%d),Vendre (+%d)
+TD_TAP_SPOT,Tippe auf einen (+) Platz,Tap a (+) spot,Toca un espacio (+),Tocca uno spazio (+),Touche un emplacement (+)
+TD_TAP_TOWER_INFO,Tippe auf einen Turm für Info & Upgrade.,Tap a tower for info & upgrade.,Toca una torre para info y mejora.,Tocca una torre per info e potenziamento.,Touche une tour pour infos et amélioration.
+TD_SELECT_TOWER_BTN,TURM AUSWÄHLEN,SELECT TOWER,SELECCIONAR TORRE,SELEZIONA TORRE,SÉLECTIONNER TOUR
+TD_SELL_BTN,VERKAUFEN,SELL,VENDER,VENDI,VENDRE
+TD_START_WAVE_1,WELLE 1 STARTEN,START WAVE 1,INICIAR OLEADA 1,AVVIA ONDATA 1,LANCER VAGUE 1
+TD_ENEMIES_LEFT,Gegner übrig: %d,Enemies left: %d,Enemigos restantes: %d,Nemici rimasti: %d,Ennemis restants : %d
+TD_NEXT_IN,Nächste in %ds,Next in %ds,Siguiente en %ds,Prossima tra %ds,Suivante dans %ds
+TD_START_NEXT_WAVE,NÄCHSTE WELLE,NEXT WAVE,SIGUIENTE OLEADA,PROSSIMA ONDATA,VAGUE SUIVANTE
+TD_SPEED,Tempo: %dx,Speed: %dx,Velocidad: %dx,Velocità: %dx,Vitesse : %dx
+TD_AUTO_SHORT_ON,Auto: AN,Auto: ON,Auto: ACTIVADO,Auto: ATTIVO,Auto : ACTIVÉ
+TD_AUTO_SHORT_OFF,Auto: AUS,Auto: OFF,Auto: DESACTIVADO,Auto: DISATTIVO,Auto : DÉSACTIVÉ
+TD_BOSS_EVERY_5,Boss alle 5 Wellen,Boss every 5 waves,Jefe cada 5 oleadas,Boss ogni 5 onde,Boss toutes les 5 vagues
+TD_DEFEATED,Besiegt: %d,Defeated: %d,Derrotados: %d,Sconfitti: %d,Vaincus : %d
+TD_PULSE_COST_BTN,Impuls (%d),Pulse (%d),Pulso (%d),Impulso (%d),Impulsion (%d)
+TD_REPAIR_COST_BTN,Reparatur (%d),Repair (%d),Reparar (%d),Ripara (%d),Réparer (%d)
+TD_PULSE_CD,Impuls (%ds),Pulse (%ds),Pulso (%ds),Impulso (%ds),Impulsion (%ds)
+TD_REPAIR_CD,Reparatur (%ds),Repair (%ds),Reparar (%ds),Ripara (%ds),Réparer (%ds)
+TD_PULSE_HINT,Impuls: Schaden + Verlangsamung,Pulse: Damage + Slow,Pulso: Daño + Ralentización,Impulso: Danni + Rallentamento,Impulsion : Dégâts + Ralentissement
+TD_BOSS_BONUS_HINT,Alle 5 Wellen: Boss +2 Kern-HP Bonus,Every 5 waves: Boss +2 Core HP bonus,Cada 5 oleadas: Jefe +2 PS de núcleo,Ogni 5 onde: Boss +2 PV nucleo bonus,Toutes les 5 vagues : Boss +2 PV noyau bonus
+TD_CORE_DESTROYED,KERN ZERSTÖRT,CORE DESTROYED,NÚCLEO DESTRUIDO,NUCLEO DISTRUTTO,NOYAU DÉTRUIT
+TD_DEFENSE_WON,VERTEIDIGUNG GEWONNEN!,DEFENSE WON!,¡DEFENSA GANADA!,DIFESA VINTA!,DÉFENSE GAGNÉE !
+TD_ROUND_SCORE,Runden-Score: %d,Round Score: %d,Puntuación de ronda: %d,Punteggio round: %d,Score de manche : %d
+TD_END_SUMMARY,%s  |  Welle: %d  |  Besiegt: %d,%s  |  Wave: %d  |  Defeated: %d,%s  |  Oleada: %d  |  Derrotados: %d,%s  |  Ondata: %d  |  Sconfitti: %d,%s  |  Vague : %d  |  Vaincus : %d
+TD_END_LIVES,Verbleibende Kern-HP: %d,Remaining Core HP: %d,PS restantes del núcleo: %d,PV nucleo rimanenti: %d,PV noyau restants : %d
+TD_RESTART_SAME,NOCHMAL SPIELEN,PLAY AGAIN,JUGAR DE NUEVO,GIOCA ANCORA,REJOUER
+TD_TO_START_MENU,ZUM STARTMENÜ,TO START MENU,AL MENÚ DE INICIO,AL MENU INIZIALE,AU MENU DÉPART
+BREAKOUT_TIME,ZEIT %.1fs,TIME %.1fs,TIEMPO %.1fs,TEMPO %.1fs,TEMPS %.1fs
+BREAKOUT_MODE,MODUS: %s,MODE: %s,MODO: %s,MODALITÀ: %s,MODE : %s
+BREAKOUT_MULTIBALL,MULTIBALL AKTIV!,MULTIBALL ACTIVE!,¡MULTIBOLA ACTIVA!,MULTIBALL ATTIVO!,MULTIBALLE ACTIF !
+BREAKOUT_EFFECT_WIDE,Breit %ds,Wide %ds,Ancho %ds,Largo %ds,Large %ds
+BREAKOUT_EFFECT_SLOW,Langsam %ds,Slow %ds,Lento %ds,Lento %ds,Lent %ds
+BREAKOUT_EFFECT_FIRE,Feuerball %ds,Fireball %ds,Bola de fuego %ds,Palla di fuoco %ds,Boule de feu %ds
+BREAKOUT_WIN_BONUS,Punkte: %d (+%d Tempo in %.1fs) • Tippen für Neustart,Score: %d (+%d Speed in %.1fs) • Tap to restart,Puntos: %d (+%d Velocidad en %.1fs) • Toca para reiniciar,Punti: %d (+%d Velocità in %.1fs) • Tocca per riavviare,Score : %d (+%d Vitesse en %.1fs) • Touche pour recommencer
+BREAKOUT_GAME_OVER_TAP,Punkte: %d • Tippen/Klicken für Neustart,Score: %d • Tap/Click to restart,Puntos: %d • Toca/Haz clic para reiniciar,Punti: %d • Tocca/Fai clic per riavviare,Score : %d • Touche/Clique pour recommencer
+BREAKOUT_LAUNCH_TAP,Tippen/Klicken zum Starten (1/2/3 = Modus),Tap/Click to launch (1/2/3 = Mode),Toca/Haz clic para empezar (1/2/3 = Modo),Tocca/Fai clic per avviare (1/2/3 = Modalità),Touche/Clique pour lancer (1/2/3 = Mode)
+TB_HUD_TOP_EXT,Welle %d [%s]  |  %s  |  Winkel: %.0f°  |  Kraft: %.0f  |  Punkte: %d%s%s,Wave %d [%s]  |  %s  |  Angle: %.0f°  |  Power: %.0f  |  Score: %d%s%s,Oleada %d [%s]  |  %s  |  Ángulo: %.0f°  |  Fuerza: %.0f  |  Puntos: %d%s%s,Ondata %d [%s]  |  %s  |  Angolo: %.0f°  |  Potenza: %.0f  |  Punti: %d%s%s,Vague %d [%s]  |  %s  |  Angle : %.0f°  |  Puissance : %.0f  |  Score : %d%s%s
+TB_WEATHER_CLEAR,KLAR,CLEAR,DESPEJADO,SERENO,CLAIR
+TB_WEATHER_STORM,STURM,STORM,TORMENTA,TEMPESTA,TEMPÊTE
+TB_WEATHER_FOG,NEBEL,FOG,NIEBLA,NEBBIA,BROUILLARD
+TB_BOT_ROLE_FLANKER,FLANKER,FLANKER,FLANQUEADOR,FIANCHEGGIATORE,FLANQUEUR
+TB_BOT_ROLE_MEDIC,SANITER,MEDIC,MÉDICO,MEDICO,MÉDECIN
+TB_BOT_ROLE_MORTAR,MÖRSER,MORTAR,MORTERO,MORTAIO,MORTIER
+TB_BOT_ROLE_ASSAULT,BOT,BOT,BOT,BOT,BOT
+TB_BOT_TURN_ROLE,%s %d am Zug...,%s %d's turn...,Turno de %s %d...,Turno di %s %d...,Tour de %s %d...
+TB_BOT_FIRING_ROLE,%s %d feuert...,%s %d firing...,%s %d disparando...,%s %d sta sparando...,%s %d tire...
+TB_EFF_SHIELD_BREAKER,Schildbrecher,Shield Breaker,Rompescudos,Frangiscudo,Brise-bouclier
+TB_POPUP_DIRECT,DIREKT +%d,DIRECT +%d,DIRECTO +%d,DIRETTO +%d,DIRECT +%d
+TB_POPUP_COMBO,%dx KOMBO +%.0f SPRIT,%dx COMBO +%.0f FUEL,%dx COMBO +%.0f COMBUSTIBLE,%dx COMBO +%.0f CARBURANTE,%dx COMBO +%.0f CARBURANT
+TB_AMMO_WALL_CAPSULE,Erdwall-Kapsel,Earthwall Capsule,Cápsula de muro,Capsula muro di terra,Capsule mur de terre
+TB_AMMO_PFX_STAHLKUGEL,Stahlkugel,Steel Ball,Bola de acero,Sfera d'acciaio,Boule d'acier
+TB_AMMO_PFX_PANZERBRECHER,Panzerbrecher,Armor Piercer,Perforablindaje,Perforacorazze,Perce-blindage
+TB_AMMO_PFX_PLASMAKERN,Plasmakern,Plasma Core,Núcleo de plasma,Nucleo al plasma,Noyau plasma
+TB_AMMO_PFX_SPLITGRANATE,Splitgranate,Cluster Grenade,Granada de racimo,Granata a grappolo,Grenade à fragmentation
+TB_AMMO_PFX_SCHWERER_MOERSER,Schwerer Mörser,Heavy Mortar,Mortero pesado,Mortaio pesante,Mortier lourd
+TB_AMMO_PFX_RAKETENSCHWARM,Raketenschwarm,Rocket Swarm,Enjambre de cohetes,Sciame di razzi,Essaim de roquettes
+TB_AMMO_PFX_SCHOCKWELLE,Schockwelle,Shockwave,Onda de choque,Onda d'urto,Onde de choc
+TB_AMMO_PFX_NAPALMKERN,Napalmkern,Napalm Core,Núcleo de napalm,Nucleo al napalm,Noyau napalm
+TB_AMMO_PFX_IMPULSKUGEL,Impulskugel,Pulse Orb,Orbe de pulso,Globo a impulsi,Orbe à impulsion
+TB_AMMO_PFX_KRISTALLSALVE,Kristallsalve,Crystal Volley,Salva de cristal,Raffica di cristallo,Salve de cristal
