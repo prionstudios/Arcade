@@ -19,7 +19,7 @@ general/ios/enabled=false
 config/name="arcade"
 run/main_scene="uid://cm3pvrfikt58d"
 config/features=PackedStringArray("4.7", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://arcade_app_icon_512.png"
 
 [audio]
 
@@ -37,10 +37,6 @@ AdsManager="*uid://drayycolla0ty"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=6
-
-[editor_plugins]
-
-enabled=PackedStringArray("res://addons/admob/plugin.cfg")
 
 [internationalization]
 
