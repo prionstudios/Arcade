@@ -22,13 +22,43 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Decode release keystore
+      - name: Decode release keystore and configure export_presets.cfg
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEYSTORE_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           mkdir -p /tmp/keystore
           echo "$KEYSTORE_B64" | tr -d '[:space:]' | base64 --decode > /tmp/keystore/arcade-release.keystore
           chmod 600 /tmp/keystore/arcade-release.keystore
+
+          python3 - << 'EOF'
+          import os, re
+
+          path = "export_presets.cfg"
+          with open(path, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          ks_path = "/tmp/keystore/arcade-release.keystore"
+          ks_user = os.environ["KEY_ALIAS"]
+          ks_pass = os.environ["KEY_PASS"]
+
+          updates = {
+              "keystore/release": f'"{ks_path}"',
+              "keystore/release_user": f'"{ks_user}"',
+              "keystore/release_password": f'"{ks_pass}"',
+          }
+
+          for key, val in updates.items():
+              pattern = rf'^{re.escape(key)}=.*$'
+              if re.search(pattern, content, flags=re.M):
+                  content = re.sub(pattern, f"{key}={val}", content, flags=re.M)
+              else:
+                  content += f"\n{key}={val}\n"
+
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(content)
+          EOF
 
       - name: Install Godot 4.7.2 and export templates
         run: |
@@ -48,10 +78,6 @@ jobs:
           mv /tmp/godot/templates/templates/* "$HOME/.local/share/godot/export_templates/$GODOT_DIR_VER/"
 
       - name: Export Release AAB and APK
-        env:
-          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: /tmp/keystore/arcade-release.keystore
-          GODOT_ANDROID_KEYSTORE_RELEASE_USER: ${{ secrets.ANDROID_KEYSTORE_ALIAS }}
-          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           mkdir -p build/android
           godot --headless --export-release "Arcade" build/android/Arcade-release.aab
