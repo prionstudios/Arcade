@@ -31,7 +31,6 @@ jobs:
           mkdir -p /tmp/keystore
           echo "$KEYSTORE_B64" | tr -d '[:space:]' | base64 --decode > /tmp/keystore/arcade-release.keystore
           chmod 600 /tmp/keystore/arcade-release.keystore
-          ls -lh /tmp/keystore/arcade-release.keystore
 
           python3 - << 'EOF'
           import os, re
@@ -62,10 +61,6 @@ jobs:
 
           with open(path, "w", encoding="utf-8") as f:
               f.write(content)
-
-          for k in updates:
-              m = re.findall(rf'^{re.escape(k)}\s*=.*$', content, flags=re.M)
-              print("SET:", m)
           EOF
 
       - name: Install Godot 4.7.2 and export templates
@@ -95,6 +90,10 @@ jobs:
           with open(path, "r", encoding="utf-8") as f:
               s = f.read()
           s = re.sub(r'^export_path=.*$', 'export_path="build/android/Arcade-release.aab"', s, flags=re.M)
+          if re.search(r'^export_format/release=.*$', s, flags=re.M):
+              s = re.sub(r'^export_format/release=.*$', 'export_format/release=1', s, flags=re.M)
+          else:
+              s += '\nexport_format/release=1\n'
           with open(path, "w", encoding="utf-8") as f:
               f.write(s)
           EOF
@@ -106,6 +105,10 @@ jobs:
           with open(path, "r", encoding="utf-8") as f:
               s = f.read()
           s = re.sub(r'^export_path=.*$', 'export_path="build/android/Arcade-release.apk"', s, flags=re.M)
+          if re.search(r'^export_format/release=.*$', s, flags=re.M):
+              s = re.sub(r'^export_format/release=.*$', 'export_format/release=0', s, flags=re.M)
+          else:
+              s += '\nexport_format/release=0\n'
           with open(path, "w", encoding="utf-8") as f:
               f.write(s)
           EOF
