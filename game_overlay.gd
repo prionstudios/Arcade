@@ -75,10 +75,17 @@ func _ready() -> void:
 	_connect_ads_manager()
 	_refresh_translated_texts()
 	call_deferred("_refresh_panel_layout")
-	if get_viewport() != null and not get_viewport().size_changed.is_connected(_refresh_panel_layout):
-		get_viewport().size_changed.connect(_refresh_panel_layout)
+	if get_viewport() != null and not get_viewport().size_changed.is_connected(_on_viewport_size_changed):
+		get_viewport().size_changed.connect(_on_viewport_size_changed)
 	_sync_sound_flag(false)
 	_apply_sfx_volume()
+
+
+func _on_viewport_size_changed() -> void:
+	_refresh_panel_layout()
+	var s := get_tree().current_scene
+	if in_game and s != null and is_instance_valid(s) and not _is_menu_scene(s.scene_file_path):
+		_check_wrong_orientation_pause(s)
 
 
 func _connect_ads_manager() -> void:
@@ -161,10 +168,7 @@ func _on_ads_revive_granted() -> void:
 
 	get_tree().paused = false
 	busy = false
-	if in_game and pause_button != null:
-		_refresh_panel_layout()
-		pause_button.show()
-		pause_button.move_to_front()
+	_show_pause_button_if_ready()
 
 
 func get_difficulty_name(level: int) -> String:
@@ -547,6 +551,30 @@ func _hide_diff_reload_curtain_deferred() -> void:
 		_diff_reload_curtain.hide()
 
 
+func _can_show_pause_button() -> bool:
+	if pause_button == null or not is_instance_valid(pause_button):
+		return false
+	if not in_game or busy or _paused_by_orientation:
+		return false
+	if pause_panel != null and pause_panel.visible:
+		return false
+	if countdown_view != null and countdown_view.visible:
+		return false
+	return true
+
+
+func _show_pause_button_if_ready() -> void:
+	if pause_button == null or not is_instance_valid(pause_button):
+		return
+	if not _can_show_pause_button():
+		pause_button.hide()
+		return
+	_refresh_panel_layout()
+	pause_button.visible = true
+	pause_button.show()
+	pause_button.move_to_front()
+
+
 func _process(delta: float) -> void:
 	var curr_locale := TranslationServer.get_locale()
 	if curr_locale != _last_locale:
@@ -557,12 +585,15 @@ func _process(delta: float) -> void:
 		countdown_view.step_animation(delta)
 
 	var s := get_tree().current_scene
-	if s == null:
+	if s == null or not is_instance_valid(s):
 		return
 	if s == last_scene:
 		_update_score_tracking(s)
-		_check_wrong_orientation_pause(s)
+		if in_game and not busy and not _paused_by_orientation and (pause_panel == null or not pause_panel.visible):
+			if not pause_button.visible:
+				_show_pause_button_if_ready()
 		return
+
 	_flush_tracked_score()
 	_reset_score_tracking_for_new_run()
 	_paused_by_orientation = false
@@ -570,6 +601,7 @@ func _process(delta: float) -> void:
 	last_scene = s
 	refresh_scene_translations(s)
 	_apply_orientation(s.scene_file_path)
+
 	if _is_menu_scene(s.scene_file_path):
 		_countdown_after_resume_on_diff_change = false
 		_cancel_countdown()
@@ -602,17 +634,15 @@ func _process(delta: float) -> void:
 			if countdown_view != null:
 				countdown_view.hide()
 			pause_panel.hide()
-			pause_button.hide()
 			_hide_diff_reload_curtain_deferred()
 			busy = false
 			get_tree().paused = false
-			_check_wrong_orientation_pause(s)
+			_show_pause_button_if_ready()
 		elif _countdown_after_resume_on_diff_change:
 			_cancel_countdown()
 			busy = false
 			get_tree().paused = true
-			if pause_button != null:
-				pause_button.hide()
+			pause_button.hide()
 			_refresh_translated_texts()
 			_refresh_panel_layout()
 			if pause_panel != null:
@@ -685,10 +715,7 @@ func _resume_without_countdown() -> void:
 	if pause_panel != null:
 		pause_panel.hide()
 	get_tree().paused = false
-	if in_game:
-		_refresh_panel_layout()
-		pause_button.show()
-		pause_button.move_to_front()
+	_show_pause_button_if_ready()
 
 
 func _check_wrong_orientation_pause(scene: Node) -> void:
@@ -831,6 +858,7 @@ func _countdown() -> void:
 	_countdown_id += 1
 	var my_id := _countdown_id
 	busy = true
+	in_game = true
 	pause_button.hide()
 	pause_panel.hide()
 	get_tree().paused = true
@@ -838,12 +866,14 @@ func _countdown() -> void:
 	var curr := get_tree().current_scene
 	var scene_path := curr.scene_file_path if curr != null else ""
 
-	while is_inside_tree() and my_id == _countdown_id and in_game and not _is_orientation_correct(scene_path):
+	var wait_loops := 0
+	while is_inside_tree() and my_id == _countdown_id and in_game and not _is_orientation_correct(scene_path) and wait_loops < 12:
+		wait_loops += 1
 		if countdown_view != null:
 			countdown_view.show()
 			countdown_view.move_to_front()
 			countdown_view.set_waiting_orientation(_expected_orientation_for_scene(scene_path))
-		await get_tree().create_timer(0.15, true).timeout
+		await get_tree().create_timer(0.12, true).timeout
 		curr = get_tree().current_scene
 		scene_path = curr.scene_file_path if curr != null else ""
 
@@ -852,6 +882,9 @@ func _countdown() -> void:
 			if countdown_view != null:
 				countdown_view.hide()
 			busy = false
+			if in_game and not _is_menu_scene(scene_path):
+				get_tree().paused = false
+				_show_pause_button_if_ready()
 		return
 
 	if countdown_view != null:
@@ -890,10 +923,7 @@ func _countdown() -> void:
 		countdown_view.hide()
 	get_tree().paused = false
 	busy = false
-	if in_game:
-		_refresh_panel_layout()
-		pause_button.show()
-		pause_button.move_to_front()
+	_show_pause_button_if_ready()
 
 
 func pause_game() -> void:
@@ -902,6 +932,7 @@ func pause_game() -> void:
 	_play_sfx("menu_open", 1.0)
 	_cancel_countdown()
 	busy = false
+	pause_button.hide()
 	get_tree().paused = true
 	_refresh_translated_texts()
 	_refresh_panel_layout()
@@ -915,6 +946,7 @@ func open_game_over_menu() -> void:
 	_play_sfx("menu_open", 0.95)
 	_cancel_countdown()
 	busy = false
+	pause_button.hide()
 	get_tree().paused = true
 	_refresh_translated_texts()
 	_refresh_panel_layout()
@@ -937,10 +969,8 @@ func resume_game() -> void:
 			_countdown()
 			return
 	get_tree().paused = false
-	if in_game and not busy:
-		_refresh_panel_layout()
-		pause_button.show()
-		pause_button.move_to_front()
+	busy = false
+	_show_pause_button_if_ready()
 
 
 func _cycle_difficulty() -> void:
@@ -1095,6 +1125,7 @@ func _build_ui() -> void:
 	pause_button.text = "II"
 	pause_button.focus_mode = Control.FOCUS_NONE
 	pause_button.mouse_filter = Control.MOUSE_FILTER_STOP
+	pause_button.process_mode = Node.PROCESS_MODE_ALWAYS
 	pause_button.anchor_left = 1.0
 	pause_button.anchor_top = 0.0
 	pause_button.anchor_right = 1.0
