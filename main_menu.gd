@@ -1,14 +1,14 @@
 extends Control
 
-const SNAKE_SCENE = "res://Hauptordner/Einzelne Games/snake.tscn"
-const PONG_SCENE = "res://Hauptordner/Einzelne Games/pong.tscn"
-const BREAKOUT_SCENE = "res://Hauptordner/Einzelne Games/breakout.tscn"
-const SHOOTER_SCENE = "res://Hauptordner/Einzelne Games/shooter.tscn"
-const TANK_SCENE = "res://Hauptordner/Einzelne Games/TankBattle/tank_menue.tscn"
-const TOWER_SCENE = "res://Hauptordner/Einzelne Games/tower_defense.tscn"
-const GRAVITY_SURGE_SCENE = "res://Hauptordner/Einzelne Games/Gravity Surge.tscn"
-const RANGLISTE_SCENE = "res://Hauptordner/rangliste.tscn"
-const LOGIN_UI_SCENE = "res://Hauptordner/login_ui.tscn"
+const SNAKE_SCENE = "res://snake.tscn"
+const PONG_SCENE = "res://pong.tscn"
+const BREAKOUT_SCENE = "res://breakout.tscn"
+const SHOOTER_SCENE = "res://shooter.tscn"
+const TANK_SCENE = "res://tank_menue.tscn"
+const TOWER_SCENE = "res://tower_defense.tscn"
+const GRAVITY_SURGE_SCENE = "res://Gravity_Surge.tscn"
+const RANGLISTE_SCENE = "res://rangliste.tscn"
+const LOGIN_UI_SCENE = "res://login_ui.tscn"
 const PERSISTENT_MUSIC_NODE_NAME := "_PersistentMenuMusicPlayer"
 
 
@@ -98,7 +98,7 @@ func _ready() -> void:
 	refresh_translations()
 	_layout_menue()
 
-	if has_node("/root/AdManager"):
+	if has_node("/root/AdsManager"):
 		AdsManager.on_returned_to_main_menu()
 
 
