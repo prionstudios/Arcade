@@ -1,4 +1,4 @@
-name: Build Android Release (AAB & APK)
+name: Build Android Release (AAB)
 
 on:
   workflow_dispatch:
@@ -51,6 +51,7 @@ jobs:
               "keystore/release": f'"{ks_path}"',
               "keystore/release_user": f'"{ks_user}"',
               "keystore/release_password": f'"{ks_pass}"',
+              "export_path": '"build/android/Arcade-release.aab"',
           }
 
           for key, val in updates.items():
@@ -62,6 +63,11 @@ jobs:
 
           with open(path, "w", encoding="utf-8") as f:
               f.write(content)
+
+          print("--- export_presets.cfg relevant lines ---")
+          for line in content.splitlines():
+              if any(k in line for k in ["keystore/", "export_path", "name=\"Arcade\"", "options]"]):
+                  print(line)
           EOF
 
       - name: Install Godot 4.7.2 and export templates
