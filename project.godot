@@ -10,8 +10,8 @@ config_version=5
 
 [admob]
 
-general/android/enabled=false
-general/android/app_id="ca-app-pub-7422407266713517~7956420249"
+general/android/enabled=true
+general/android/app_id="ca-app-pub-7422407266713517~7956428249"
 general/ios/enabled=false
 
 [application]
@@ -23,14 +23,14 @@ config/icon="res://icon.svg"
 
 [audio]
 
-buses/default_bus_layout="uid://d2ttkchelqv5o"
+buses/default_bus_layout="uid://d2ftkchelqv5o"
 
 [autoload]
 
-GameOverlay="*uid://c3fjc8bii1g45"
-SoundManager="*uid://c7nxl68vs803q"
-HighscoreManager="*uid://bi8efy7k28r8s"
-AdsManager="*uid://drpyyco11a0ty"
+GameOverlay="*uid://c3fjc8biitg61"
+SoundManager="*uid://c7ne168vs8c4q"
+HighscoreManager="*uid://bibefy7h20r0s"
+AdsManager="*uid://drayycolla0ty"
 
 [display]
 
@@ -54,4 +54,4 @@ locale/translations=PackedStringArray("res://translations/ui.de.translation", "r
 
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
-textures/vram_compression/import_s3tc_bptc=true
+textures/vram_compression/import_etc2_astc=true
