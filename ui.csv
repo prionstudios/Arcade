@@ -148,7 +148,6 @@ TB_STARTER_DESC,Normal · DMG nach Sternen · Ausgewogene Weite,Normal · DMG by
 TB_UNLIMITED_STAR,★ | unbegrenzt,★ | unlimited,★ | ilimitado,★ | illimitato,★ | illimité
 TB_AMMO_DMG_MULT,%s · %.1fx DMG,%s · %.1fx DMG,%s · %.1fx daño,%s · %.1fx danni,%s · %.1fx dégâts
 TB_LANDSCAPE_ONLY,NUR QUERFORMAT,LANDSCAPE ONLY,SOLO HORIZONTAL,SOLO ORIZZONTALE,PAYSAGE UNIQUEMENT
-TB_ROTATE_LANDSCAPE,Bitte Gerät ins Querformat drehen,Please rotate device to landscape,Por favor gira el dispositivo a horizontal,Ruota il dispositivo in orizzontale,Veuillez tourner l'appareil en paysage
 TB_MY_TANK,Mein Panzer,My Tank,Mi tanque,Il mio carro,Mon char
 TB_BOTS_BAR,Bots (%d),Bots (%d),Bots (%d),Bot (%d),Bots (%d)
 TB_WIND_RIGHT,Wind: %.0f →,Wind: %.0f →,Viento: %.0f →,Vento: %.0f →,Vent : %.0f →
